@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-*/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+firebase-service-account*.json
+serviceAccountKey*.json
+datasets/original/*
+datasets/processed/*
+!datasets/original/.gitkeep
+!datasets/processed/.gitkeep

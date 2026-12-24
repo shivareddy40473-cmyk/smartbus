@@ -1,0 +1,53 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "users": {
+      "$userId": {
+        ".read": "auth != null && (auth.uid === $userId || root.child('users').child(auth.uid).child('role').val() === 'admin')",
+        ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'"
+      }
+    },
+
+    "drivers": {
+      ".read": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'",
+      "$driverId": {
+        ".read": "auth != null && (auth.uid === $driverId || root.child('users').child(auth.uid).child('role').val() === 'admin')",
+        ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'"
+      }
+    },
+
+    "buses": {
+      ".read": "auth != null",
+      "$busId": {
+        ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'",
+        ".validate": "!newData.exists() || (newData.hasChildren(['busId', 'busNumber', 'routeId', 'status']) && (newData.child('status').val() === 'active' || newData.child('status').val() === 'inactive'))"
+      }
+    },
+
+    "routes": {
+      ".read": "auth != null",
+      "$routeId": {
+        ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'",
+        ".validate": "!newData.exists() || (newData.hasChildren(['routeId', 'routeName', 'stopIds']) && newData.child('stopIds').hasChildren())"
+      }
+    },
+
+    "stops": {
+      ".read": "auth != null",
+      "$stopId": {
+        ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'",
+        ".validate": "!newData.exists() || (newData.hasChildren(['stopId', 'name', 'latitude', 'longitude']) && newData.child('latitude').isNumber() && newData.child('longitude').isNumber())"
+      }
+    },
+
+    "busLocations": {
+      ".read": "auth != null",
+      "$busId": {
+        ".write": "auth != null && (root.child('users').child(auth.uid).child('role').val() === 'admin' || (root.child('users').child(auth.uid).child('role').val() === 'driver' && root.child('drivers').child(auth.uid).child('assignedBusId').val() === $busId))",
+        ".validate": "!newData.exists() || (newData.hasChildren(['latitude', 'longitude', 'updatedAt']) && newData.child('latitude').isNumber() && newData.child('latitude').val() >= -90 && newData.child('latitude').val() <= 90 && newData.child('longitude').isNumber() && newData.child('longitude').val() >= -180 && newData.child('longitude').val() <= 180 && newData.child('updatedAt').isNumber() && newData.child('tracking').isBoolean())"
+      }
+    }
+  }
+}

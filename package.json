@@ -1,0 +1,19 @@
+{
+  "name": "smartbus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SmartBus live bus tracking application (React + Express + Firebase)",
+  "scripts": {
+    "install:all": "npm ci --prefix backend && npm ci --prefix frontend",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix backend test && npm --prefix frontend test",
+    "test:e2e": "npm run build && node --test --test-concurrency=1 e2e/local-demo.test.mjs e2e/backend-demo.test.mjs",
+    "test:deployed": "node --test e2e/deployed-smoke.test.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.50.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
