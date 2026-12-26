@@ -1,5 +1,6 @@
 import { getApp, getApps, initializeApp } from 'firebase/app'
 import {
+  connectAuthEmulator,
   createUserWithEmailAndPassword,
   getAuth,
   onAuthStateChanged,
@@ -7,7 +8,7 @@ import {
   signOut,
   updateProfile,
 } from 'firebase/auth'
-import { getDatabase, onValue, ref } from 'firebase/database'
+import { connectDatabaseEmulator, getDatabase, onValue, ref } from 'firebase/database'
 
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
@@ -32,12 +33,32 @@ function ensureApp() {
   return getApps().length ? getApp() : initializeApp(firebaseConfig)
 }
 
+// Local Firebase Emulator Suite only. Set VITE_FIREBASE_USE_EMULATOR=true to
+// test the Firebase Auth + Realtime Database path without a cloud project.
+const useEmulators = import.meta.env.VITE_FIREBASE_USE_EMULATOR === 'true'
+const authEmulatorUrl = `http://${import.meta.env.VITE_FIREBASE_AUTH_EMULATOR_HOST || '127.0.0.1:9099'}`
+const [databaseEmulatorHost, databaseEmulatorPort] = (
+  import.meta.env.VITE_FIREBASE_DATABASE_EMULATOR_HOST || '127.0.0.1:9000'
+).split(':')
+let authEmulatorAttached = false
+let databaseEmulatorAttached = false
+
 function ensureAuth() {
-  return getAuth(ensureApp())
+  const auth = getAuth(ensureApp())
+  if (useEmulators && !authEmulatorAttached) {
+    connectAuthEmulator(auth, authEmulatorUrl, { disableWarnings: true })
+    authEmulatorAttached = true
+  }
+  return auth
 }
 
 function ensureDatabase() {
-  return getDatabase(ensureApp())
+  const database = getDatabase(ensureApp())
+  if (useEmulators && !databaseEmulatorAttached) {
+    connectDatabaseEmulator(database, databaseEmulatorHost, Number(databaseEmulatorPort))
+    databaseEmulatorAttached = true
+  }
+  return database
 }
 
 export async function signInWithEmail(email, password) {

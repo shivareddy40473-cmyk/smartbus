@@ -8,6 +8,7 @@
     "build": "npm --prefix frontend run build",
     "test": "npm --prefix backend test && npm --prefix frontend test",
     "test:e2e": "npm run build && node --test --test-concurrency=1 e2e/local-demo.test.mjs e2e/backend-demo.test.mjs",
+    "test:firebase": "node --test --test-concurrency=1 e2e/firebase-emulator.test.mjs",
     "test:deployed": "node --test e2e/deployed-smoke.test.mjs"
   },
   "devDependencies": {

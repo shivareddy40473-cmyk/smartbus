@@ -181,7 +181,42 @@ On startup with `BOOTSTRAP_ADMIN_EMAIL` and `BOOTSTRAP_ADMIN_PASSWORD`, the back
 7. The driver signs in with the driver email and password, confirms the assigned bus, grants location permission, and presses **Start tracking**.
 8. A passenger on another device sees the marker move through the Realtime Database subscription.
 
-### 3.4 Publish the database rules
+### 3.4 Test locally with the Firebase Emulator Suite
+
+You can test the Firebase path without a cloud project. This needs Node.js, network access for `npx firebase-tools`, and Java 25 or newer.
+
+Start the Auth and Realtime Database emulators from the repository root:
+
+```bash
+npx firebase-tools emulators:start --only auth,database --project demo-smartbus
+```
+
+Then set these values in the root `.env` (no service account is needed):
+
+```env
+PORT=4000
+DEMO_AUTH=false
+FIREBASE_PROJECT_ID=demo-smartbus
+FIREBASE_DATABASE_URL=https://demo-smartbus-default-rtdb.firebaseio.com
+FIREBASE_AUTH_EMULATOR_HOST=127.0.0.1:9099
+FIREBASE_DATABASE_EMULATOR_HOST=127.0.0.1:9000
+BOOTSTRAP_ADMIN_EMAIL=admin@smartbus.test
+BOOTSTRAP_ADMIN_PASSWORD=admin123456
+
+VITE_API_BASE_URL=http://localhost:4000/api
+VITE_FIREBASE_API_KEY=demo-api-key
+VITE_FIREBASE_AUTH_DOMAIN=demo-smartbus.firebaseapp.com
+VITE_FIREBASE_DATABASE_URL=https://demo-smartbus-default-rtdb.firebaseio.com
+VITE_FIREBASE_PROJECT_ID=demo-smartbus
+VITE_FIREBASE_APP_ID=1:1:web:smartbus
+VITE_FIREBASE_USE_EMULATOR=true
+```
+
+Start the backend and frontend as in section 3.3. Sign in with the bootstrap admin email and password. The emulator data is lost when the emulators stop.
+
+The automated test `npm run test:firebase` starts the emulators, the backend, and the browser by itself.
+
+### 3.5 Publish the database rules
 
 Rules live in `firebase/database.rules.json`. Publish them with the Firebase CLI:
 
@@ -192,7 +227,7 @@ npx firebase-tools deploy --only database --project your-project-id
 
 Or paste the file contents into **Realtime Database → Rules → Publish**. The backend Admin SDK bypasses rules, so server checks are still the main guard. The rules add defense in depth for direct client access.
 
-### 3.5 Data paths
+### 3.6 Data paths
 
 ```text
 /users/{userId}          profile and role (passenger | driver | admin)
@@ -226,6 +261,9 @@ npm test
 # Browser tests: local demo and Express backend demo, using installed Chrome
 npm run test:e2e
 
+# Firebase live path on the local emulators (needs Java 25+ and npx firebase-tools)
+npm run test:firebase
+
 # Smoke test the deployed site (defaults to the hosted demo URL)
 npm run test:deployed
 
@@ -241,10 +279,11 @@ On Windows Git Bash, set `CHROME_PATH` if Chrome is not in a standard location.
 - Browser, local demo: landing page; passenger search by bus number and route; bus details; map markers and route stops; approximate ETA; stale and unavailable warnings; no-result search; driver GPS permission granted, denied, and unsupported; Start/Stop/Start tracking; persistence across reload; reset demo data; admin CRUD, duplicate rejection, invalid stop coordinates, assignment clearing; mobile width overflow check.
 - Browser, backend demo: API-backed data and live movement; unassigned driver disabled controls; browser GPS upload, simulator non-overwrite, stop/resume; denied-permission message; admin changes checked through the API and after reload.
 - Production guard: the server exits if started with `NODE_ENV=production` and `DEMO_AUTH=true`, or without Firebase Admin credentials.
+- Firebase emulator (`npm run test:firebase`): server starts in production mode against the Auth and Realtime Database emulators; bootstrap admin is created; ID token checks and role rules work; passenger, unassigned and admin callers cannot post locations; admin creates stops, route, bus, driver and assignment; driver signs in through the browser UI, shares browser GPS, stops tracking; passenger signs in through the browser and sees a new location arrive from the Realtime Database subscription.
 
 ### Not covered by automated tests
 
-- Real Firebase Authentication and Realtime Database calls. The Firebase code path and rules file are included, but no Firebase project credentials are available in this workspace. Run the Firebase mode checklist in section 3 after adding your own project.
+- A real Firebase cloud project and the published database rules. The emulator test covers the same code path locally, but no cloud credentials are available in this workspace. Run the Firebase mode checklist in section 3 after adding your own project.
 - Real GPS hardware. Browser tests use Chrome's simulated geolocation permission and coordinates; denied and unsupported cases are simulated too.
 - Map tile availability or OpenStreetMap rate limits.
 - Email/password reset, push notifications, trip history, and native background tracking (out of scope for this release).

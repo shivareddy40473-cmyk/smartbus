@@ -22,11 +22,16 @@ function serviceAccountFromEnv() {
   return null
 }
 
+export function firebaseEmulatorsEnabled() {
+  return Boolean(process.env.FIREBASE_AUTH_EMULATOR_HOST || process.env.FIREBASE_DATABASE_EMULATOR_HOST)
+}
+
 export function firebaseEnabled() {
   return Boolean(
     process.env.FIREBASE_PROJECT_ID &&
       process.env.FIREBASE_DATABASE_URL &&
-      (process.env.FIREBASE_SERVICE_ACCOUNT_JSON ||
+      (firebaseEmulatorsEnabled() ||
+        process.env.FIREBASE_SERVICE_ACCOUNT_JSON ||
         process.env.FIREBASE_SERVICE_ACCOUNT_PATH ||
         process.env.GOOGLE_APPLICATION_CREDENTIALS),
   )
@@ -39,17 +44,21 @@ export function initFirebase() {
 
   try {
     const serviceAccount = serviceAccountFromEnv()
-    if (!serviceAccount) {
+    const emulators = firebaseEmulatorsEnabled()
+    if (!serviceAccount && !emulators) {
       throw new Error('Firebase service account credentials are missing or unreadable.')
     }
-    if (serviceAccount.project_id && process.env.FIREBASE_PROJECT_ID !== serviceAccount.project_id) {
+    if (serviceAccount?.project_id && process.env.FIREBASE_PROJECT_ID !== serviceAccount.project_id) {
       throw new Error('FIREBASE_PROJECT_ID does not match the service account project_id.')
     }
-    return admin.initializeApp({
-      credential: admin.credential.cert(serviceAccount),
+    const options = {
       databaseURL: process.env.FIREBASE_DATABASE_URL,
       projectId: process.env.FIREBASE_PROJECT_ID,
-    })
+    }
+    // When an emulator host is set, the Admin SDK talks to the local emulator
+    // and needs no real service account.
+    if (serviceAccount) options.credential = admin.credential.cert(serviceAccount)
+    return admin.initializeApp(options)
   } catch (error) {
     initError = error
     throw error
