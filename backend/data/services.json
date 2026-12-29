@@ -1,0 +1,1030 @@
+{
+  "source": "data.txt",
+  "title": "Bus Services and Departure Times",
+  "services": [
+    {
+      "serviceNo": "2085",
+      "serviceType": "Super Luxury",
+      "destination": "Tirupathi",
+      "leavesAt": "21:45:00",
+      "leavesAt24": "21:45",
+      "leavesAtLabel": "9:45 PM"
+    },
+    {
+      "serviceNo": "5023",
+      "serviceType": "Super Luxury",
+      "destination": "Kurnool",
+      "leavesAt": "04:00:00",
+      "leavesAt24": "04:00",
+      "leavesAtLabel": "4:00 AM"
+    },
+    {
+      "serviceNo": "5607",
+      "serviceType": "Deluxe",
+      "destination": "Kurnool",
+      "leavesAt": "15:30:00",
+      "leavesAt24": "15:30",
+      "leavesAtLabel": "3:30 PM"
+    },
+    {
+      "serviceNo": "5659",
+      "serviceType": "Deluxe",
+      "destination": "Kurnool",
+      "leavesAt": "12:15:00",
+      "leavesAt24": "12:15",
+      "leavesAtLabel": "12:15 PM"
+    },
+    {
+      "serviceNo": "5665",
+      "serviceType": "Super Luxury",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "23:30:00",
+      "leavesAt24": "23:30",
+      "leavesAtLabel": "11:30 PM"
+    },
+    {
+      "serviceNo": "5721",
+      "serviceType": "Super Luxury",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "00:30:00",
+      "leavesAt24": "00:30",
+      "leavesAtLabel": "12:30 AM"
+    },
+    {
+      "serviceNo": "5893",
+      "serviceType": "Super Luxury",
+      "destination": "Bengaluru Shanthi Nagar Bmtc Bs",
+      "leavesAt": "20:45:00",
+      "leavesAt24": "20:45",
+      "leavesAtLabel": "8:45 PM"
+    },
+    {
+      "serviceNo": "5894",
+      "serviceType": "Super Luxury",
+      "destination": "Markapuram",
+      "leavesAt": "05:00:00",
+      "leavesAt24": "05:00",
+      "leavesAtLabel": "5:00 AM"
+    },
+    {
+      "serviceNo": "5958",
+      "serviceType": "Super Luxury",
+      "destination": "Giddalur",
+      "leavesAt": "04:20:00",
+      "leavesAt24": "04:20",
+      "leavesAtLabel": "4:20 AM"
+    },
+    {
+      "serviceNo": "5962",
+      "serviceType": "Deluxe",
+      "destination": "Giddalur",
+      "leavesAt": "02:30:00",
+      "leavesAt24": "02:30",
+      "leavesAtLabel": "2:30 AM"
+    },
+    {
+      "serviceNo": "6037",
+      "serviceType": "Express",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "08:15:00",
+      "leavesAt24": "08:15",
+      "leavesAtLabel": "8:15 AM"
+    },
+    {
+      "serviceNo": "6041",
+      "serviceType": "Express",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "17:45:00",
+      "leavesAt24": "17:45",
+      "leavesAtLabel": "5:45 PM"
+    },
+    {
+      "serviceNo": "6043",
+      "serviceType": "Deluxe",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "10:15:00",
+      "leavesAt24": "10:15",
+      "leavesAtLabel": "10:15 AM"
+    },
+    {
+      "serviceNo": "6044",
+      "serviceType": "Deluxe",
+      "destination": "Kadapa",
+      "leavesAt": "13:40:00",
+      "leavesAt24": "13:40",
+      "leavesAtLabel": "1:40 PM"
+    },
+    {
+      "serviceNo": "6047",
+      "serviceType": "Deluxe",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "21:45:00",
+      "leavesAt24": "21:45",
+      "leavesAtLabel": "9:45 PM"
+    },
+    {
+      "serviceNo": "6048",
+      "serviceType": "Deluxe",
+      "destination": "Kadapa",
+      "leavesAt": "02:00:00",
+      "leavesAt24": "02:00",
+      "leavesAtLabel": "2:00 AM"
+    },
+    {
+      "serviceNo": "6049",
+      "serviceType": "Super Luxury",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "11:45:00",
+      "leavesAt24": "11:45",
+      "leavesAtLabel": "11:45 AM"
+    },
+    {
+      "serviceNo": "6050",
+      "serviceType": "Super Luxury",
+      "destination": "Kadapa",
+      "leavesAt": "12:45:00",
+      "leavesAt24": "12:45",
+      "leavesAtLabel": "12:45 PM"
+    },
+    {
+      "serviceNo": "6071",
+      "serviceType": "Super Luxury",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "12:30:00",
+      "leavesAt24": "12:30",
+      "leavesAtLabel": "12:30 PM"
+    },
+    {
+      "serviceNo": "6113",
+      "serviceType": "Deluxe",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "22:45:00",
+      "leavesAt24": "22:45",
+      "leavesAtLabel": "10:45 PM"
+    },
+    {
+      "serviceNo": "6195",
+      "serviceType": "Super Luxury",
+      "destination": "Badvel",
+      "leavesAt": "02:05:00",
+      "leavesAt24": "02:05",
+      "leavesAtLabel": "2:05 AM"
+    },
+    {
+      "serviceNo": "6197",
+      "serviceType": "Deluxe",
+      "destination": "Badvel",
+      "leavesAt": "01:45:00",
+      "leavesAt24": "01:45",
+      "leavesAtLabel": "1:45 AM"
+    },
+    {
+      "serviceNo": "6264",
+      "serviceType": "Super Luxury",
+      "destination": "Nellore",
+      "leavesAt": "09:00:00",
+      "leavesAt24": "09:00",
+      "leavesAtLabel": "9:00 AM"
+    },
+    {
+      "serviceNo": "6276",
+      "serviceType": "Super Luxury",
+      "destination": "Tirupathi",
+      "leavesAt": "22:45:00",
+      "leavesAt24": "22:45",
+      "leavesAtLabel": "10:45 PM"
+    },
+    {
+      "serviceNo": "6287",
+      "serviceType": "Super Luxury",
+      "destination": "Kurnool",
+      "leavesAt": "14:15:00",
+      "leavesAt24": "14:15",
+      "leavesAtLabel": "2:15 PM"
+    },
+    {
+      "serviceNo": "6292",
+      "serviceType": "Indra Ac",
+      "destination": "Chennai",
+      "leavesAt": "20:00:00",
+      "leavesAt24": "20:00",
+      "leavesAtLabel": "8:00 PM"
+    },
+    {
+      "serviceNo": "6293",
+      "serviceType": "Indra Ac",
+      "destination": "Kurnool",
+      "leavesAt": "04:00:00",
+      "leavesAt24": "04:00",
+      "leavesAtLabel": "4:00 AM"
+    },
+    {
+      "serviceNo": "6294",
+      "serviceType": "Indra Ac",
+      "destination": "Chennai",
+      "leavesAt": "21:45:00",
+      "leavesAt24": "21:45",
+      "leavesAtLabel": "9:45 PM"
+    },
+    {
+      "serviceNo": "6295",
+      "serviceType": "Indra Ac",
+      "destination": "Kurnool",
+      "leavesAt": "06:00:00",
+      "leavesAt24": "06:00",
+      "leavesAtLabel": "6:00 AM"
+    },
+    {
+      "serviceNo": "6296",
+      "serviceType": "Super Luxury",
+      "destination": "Chennai",
+      "leavesAt": "17:45:00",
+      "leavesAt24": "17:45",
+      "leavesAtLabel": "5:45 PM"
+    },
+    {
+      "serviceNo": "6298",
+      "serviceType": "Super Luxury",
+      "destination": "Chennai",
+      "leavesAt": "19:15:00",
+      "leavesAt24": "19:15",
+      "leavesAtLabel": "7:15 PM"
+    },
+    {
+      "serviceNo": "6299",
+      "serviceType": "Super Luxury",
+      "destination": "Kurnool",
+      "leavesAt": "06:30:00",
+      "leavesAt24": "06:30",
+      "leavesAtLabel": "6:30 AM"
+    },
+    {
+      "serviceNo": "6302",
+      "serviceType": "Super Luxury",
+      "destination": "Tirupathi",
+      "leavesAt": "22:15:00",
+      "leavesAt24": "22:15",
+      "leavesAtLabel": "10:15 PM"
+    },
+    {
+      "serviceNo": "6303",
+      "serviceType": "Super Luxury",
+      "destination": "Kurnool",
+      "leavesAt": "12:30:00",
+      "leavesAt24": "12:30",
+      "leavesAtLabel": "12:30 PM"
+    },
+    {
+      "serviceNo": "6306",
+      "serviceType": "Deluxe",
+      "destination": "Tirupathi",
+      "leavesAt": "08:45:00",
+      "leavesAt24": "08:45",
+      "leavesAtLabel": "8:45 AM"
+    },
+    {
+      "serviceNo": "6307",
+      "serviceType": "Deluxe",
+      "destination": "Kurnool",
+      "leavesAt": "03:00:00",
+      "leavesAt24": "03:00",
+      "leavesAtLabel": "3:00 AM"
+    },
+    {
+      "serviceNo": "6309",
+      "serviceType": "Deluxe",
+      "destination": "Kurnool",
+      "leavesAt": "03:35:00",
+      "leavesAt24": "03:35",
+      "leavesAtLabel": "3:35 AM"
+    },
+    {
+      "serviceNo": "6316",
+      "serviceType": "Deluxe",
+      "destination": "Tirupathi",
+      "leavesAt": "20:15:00",
+      "leavesAt24": "20:15",
+      "leavesAtLabel": "8:15 PM"
+    },
+    {
+      "serviceNo": "6317",
+      "serviceType": "Deluxe",
+      "destination": "Kurnool",
+      "leavesAt": "12:50:00",
+      "leavesAt24": "12:50",
+      "leavesAtLabel": "12:50 PM"
+    },
+    {
+      "serviceNo": "6320",
+      "serviceType": "Deluxe",
+      "destination": "Tirupathi",
+      "leavesAt": "23:15:00",
+      "leavesAt24": "23:15",
+      "leavesAtLabel": "11:15 PM"
+    },
+    {
+      "serviceNo": "6321",
+      "serviceType": "Deluxe",
+      "destination": "Kurnool",
+      "leavesAt": "15:00:00",
+      "leavesAt24": "15:00",
+      "leavesAtLabel": "3:00 PM"
+    },
+    {
+      "serviceNo": "6322",
+      "serviceType": "Deluxe",
+      "destination": "Tirupathi",
+      "leavesAt": "00:05:00",
+      "leavesAt24": "00:05",
+      "leavesAtLabel": "12:05 AM"
+    },
+    {
+      "serviceNo": "6323",
+      "serviceType": "Deluxe",
+      "destination": "Kurnool",
+      "leavesAt": "17:00:00",
+      "leavesAt24": "17:00",
+      "leavesAtLabel": "5:00 PM"
+    },
+    {
+      "serviceNo": "6325",
+      "serviceType": "Super Luxury",
+      "destination": "Tirupathi",
+      "leavesAt": "00:15:00",
+      "leavesAt24": "00:15",
+      "leavesAtLabel": "12:15 AM"
+    },
+    {
+      "serviceNo": "6380",
+      "serviceType": "Super Luxury",
+      "destination": "Nellore",
+      "leavesAt": "21:30:00",
+      "leavesAt24": "21:30",
+      "leavesAtLabel": "9:30 PM"
+    },
+    {
+      "serviceNo": "6381",
+      "serviceType": "Super Luxury",
+      "destination": "Kurnool",
+      "leavesAt": "03:30:00",
+      "leavesAt24": "03:30",
+      "leavesAtLabel": "3:30 AM"
+    },
+    {
+      "serviceNo": "6382",
+      "serviceType": "Deluxe",
+      "destination": "Nellore",
+      "leavesAt": "11:00:00",
+      "leavesAt24": "11:00",
+      "leavesAtLabel": "11:00 AM"
+    },
+    {
+      "serviceNo": "6388",
+      "serviceType": "Super Luxury",
+      "destination": "Vijayawada",
+      "leavesAt": "20:30:00",
+      "leavesAt24": "20:30",
+      "leavesAtLabel": "8:30 PM"
+    },
+    {
+      "serviceNo": "6411",
+      "serviceType": "Super Luxury",
+      "destination": "Jbs",
+      "leavesAt": "21:15:00",
+      "leavesAt24": "21:15",
+      "leavesAtLabel": "9:15 PM"
+    },
+    {
+      "serviceNo": "6412",
+      "serviceType": "Super Luxury",
+      "destination": "Tirupathi",
+      "leavesAt": "08:00:00",
+      "leavesAt24": "08:00",
+      "leavesAtLabel": "8:00 AM"
+    },
+    {
+      "serviceNo": "6413",
+      "serviceType": "Super Luxury",
+      "destination": "Kphb Colony",
+      "leavesAt": "22:30:00",
+      "leavesAt24": "22:30",
+      "leavesAtLabel": "10:30 PM"
+    },
+    {
+      "serviceNo": "6417",
+      "serviceType": "Indra Ac",
+      "destination": "Bhel",
+      "leavesAt": "23:00:00",
+      "leavesAt24": "23:00",
+      "leavesAtLabel": "11:00 PM"
+    },
+    {
+      "serviceNo": "6419",
+      "serviceType": "Deluxe",
+      "destination": "Tirupathi",
+      "leavesAt": "14:30:00",
+      "leavesAt24": "14:30",
+      "leavesAtLabel": "2:30 PM"
+    },
+    {
+      "serviceNo": "6422",
+      "serviceType": "Super Luxury",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "22:00:00",
+      "leavesAt24": "22:00",
+      "leavesAtLabel": "10:00 PM"
+    },
+    {
+      "serviceNo": "6424",
+      "serviceType": "Deluxe",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "21:30:00",
+      "leavesAt24": "21:30",
+      "leavesAtLabel": "9:30 PM"
+    },
+    {
+      "serviceNo": "6429",
+      "serviceType": "Super Luxury",
+      "destination": "Vijayawada",
+      "leavesAt": "08:30:00",
+      "leavesAt24": "08:30",
+      "leavesAtLabel": "8:30 AM"
+    },
+    {
+      "serviceNo": "6431",
+      "serviceType": "Super Luxury",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "11:00:00",
+      "leavesAt24": "11:00",
+      "leavesAtLabel": "11:00 AM"
+    },
+    {
+      "serviceNo": "6433",
+      "serviceType": "Deluxe",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "09:30:00",
+      "leavesAt24": "09:30",
+      "leavesAtLabel": "9:30 AM"
+    },
+    {
+      "serviceNo": "6435",
+      "serviceType": "Express",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "22:15:00",
+      "leavesAt24": "22:15",
+      "leavesAtLabel": "10:15 PM"
+    },
+    {
+      "serviceNo": "6437",
+      "serviceType": "Super Luxury",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "22:45:00",
+      "leavesAt24": "22:45",
+      "leavesAtLabel": "10:45 PM"
+    },
+    {
+      "serviceNo": "6438",
+      "serviceType": "Deluxe",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "10:30:00",
+      "leavesAt24": "10:30",
+      "leavesAtLabel": "10:30 AM"
+    },
+    {
+      "serviceNo": "6441",
+      "serviceType": "Express",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "21:00:00",
+      "leavesAt24": "21:00",
+      "leavesAtLabel": "9:00 PM"
+    },
+    {
+      "serviceNo": "6442",
+      "serviceType": "Super Luxury",
+      "destination": "Chennai",
+      "leavesAt": "20:00:00",
+      "leavesAt24": "20:00",
+      "leavesAtLabel": "8:00 PM"
+    },
+    {
+      "serviceNo": "6443",
+      "serviceType": "Super Luxury",
+      "destination": "Kurnool",
+      "leavesAt": "07:00:00",
+      "leavesAt24": "07:00",
+      "leavesAtLabel": "7:00 AM"
+    },
+    {
+      "serviceNo": "6444",
+      "serviceType": "Super Luxury",
+      "destination": "Chennai",
+      "leavesAt": "19:00:00",
+      "leavesAt24": "19:00",
+      "leavesAtLabel": "7:00 PM"
+    },
+    {
+      "serviceNo": "6445",
+      "serviceType": "Super Luxury",
+      "destination": "Kurnool",
+      "leavesAt": "06:00:00",
+      "leavesAt24": "06:00",
+      "leavesAtLabel": "6:00 AM"
+    },
+    {
+      "serviceNo": "6446",
+      "serviceType": "Deluxe",
+      "destination": "Tirupathi",
+      "leavesAt": "21:00:00",
+      "leavesAt24": "21:00",
+      "leavesAtLabel": "9:00 PM"
+    },
+    {
+      "serviceNo": "6447",
+      "serviceType": "Deluxe",
+      "destination": "Tirupathi",
+      "leavesAt": "05:15:00",
+      "leavesAt24": "05:15",
+      "leavesAtLabel": "5:15 AM"
+    },
+    {
+      "serviceNo": "6448",
+      "serviceType": "Deluxe",
+      "destination": "Tirupathi",
+      "leavesAt": "09:30:00",
+      "leavesAt24": "09:30",
+      "leavesAtLabel": "9:30 AM"
+    },
+    {
+      "serviceNo": "6450",
+      "serviceType": "Super Luxury",
+      "destination": "Tirupathi",
+      "leavesAt": "22:00:00",
+      "leavesAt24": "22:00",
+      "leavesAtLabel": "10:00 PM"
+    },
+    {
+      "serviceNo": "6451",
+      "serviceType": "Deluxe",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "05:00:00",
+      "leavesAt24": "05:00",
+      "leavesAtLabel": "5:00 AM"
+    },
+    {
+      "serviceNo": "6453",
+      "serviceType": "Express",
+      "destination": "Mahanandi",
+      "leavesAt": "18:00:00",
+      "leavesAt24": "18:00",
+      "leavesAtLabel": "6:00 PM"
+    },
+    {
+      "serviceNo": "6454",
+      "serviceType": "Express",
+      "destination": "Mahanandi",
+      "leavesAt": "09:45:00",
+      "leavesAt24": "09:45",
+      "leavesAtLabel": "9:45 AM"
+    },
+    {
+      "serviceNo": "6455",
+      "serviceType": "Indra Ac",
+      "destination": "Bengaluru Shanthi Nagar Bmtc Bs",
+      "leavesAt": "21:00:00",
+      "leavesAt24": "21:00",
+      "leavesAtLabel": "9:00 PM"
+    },
+    {
+      "serviceNo": "6459",
+      "serviceType": "Super Luxury",
+      "destination": "Tirupathi",
+      "leavesAt": "23:00:00",
+      "leavesAt24": "23:00",
+      "leavesAtLabel": "11:00 PM"
+    },
+    {
+      "serviceNo": "6462",
+      "serviceType": "Indra Ac",
+      "destination": "Bhel",
+      "leavesAt": "11:50:00",
+      "leavesAt24": "11:50",
+      "leavesAtLabel": "11:50 AM"
+    },
+    {
+      "serviceNo": "6464",
+      "serviceType": "Super Luxury",
+      "destination": "Nellore",
+      "leavesAt": "21:45:00",
+      "leavesAt24": "21:45",
+      "leavesAtLabel": "9:45 PM"
+    },
+    {
+      "serviceNo": "6465",
+      "serviceType": "Super Luxury",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "23:15:00",
+      "leavesAt24": "23:15",
+      "leavesAtLabel": "11:15 PM"
+    },
+    {
+      "serviceNo": "6466",
+      "serviceType": "Super Luxury",
+      "destination": "Bengaluru Shanthi Nagar Bmtc Bs",
+      "leavesAt": "20:00:00",
+      "leavesAt24": "20:00",
+      "leavesAtLabel": "8:00 PM"
+    },
+    {
+      "serviceNo": "6492",
+      "serviceType": "Super Luxury",
+      "destination": "Srisailam",
+      "leavesAt": "04:45:00",
+      "leavesAt24": "04:45",
+      "leavesAtLabel": "4:45 AM"
+    },
+    {
+      "serviceNo": "6501",
+      "serviceType": "Super Luxury",
+      "destination": "Chennai",
+      "leavesAt": "21:00:00",
+      "leavesAt24": "21:00",
+      "leavesAtLabel": "9:00 PM"
+    },
+    {
+      "serviceNo": "6514",
+      "serviceType": "Super Luxury",
+      "destination": "Mantralayam",
+      "leavesAt": "02:45:00",
+      "leavesAt24": "02:45",
+      "leavesAtLabel": "2:45 AM"
+    },
+    {
+      "serviceNo": "6540",
+      "serviceType": "Super Luxury",
+      "destination": "Mantralayam",
+      "leavesAt": "03:45:00",
+      "leavesAt24": "03:45",
+      "leavesAtLabel": "3:45 AM"
+    },
+    {
+      "serviceNo": "6541",
+      "serviceType": "Express",
+      "destination": "Nellore",
+      "leavesAt": "21:30:00",
+      "leavesAt24": "21:30",
+      "leavesAtLabel": "9:30 PM"
+    },
+    {
+      "serviceNo": "6542",
+      "serviceType": "Express",
+      "destination": "Mantralayam",
+      "leavesAt": "02:35:00",
+      "leavesAt24": "02:35",
+      "leavesAtLabel": "2:35 AM"
+    },
+    {
+      "serviceNo": "6544",
+      "serviceType": "Super Luxury",
+      "destination": "Mantralayam",
+      "leavesAt": "02:15:00",
+      "leavesAt24": "02:15",
+      "leavesAtLabel": "2:15 AM"
+    },
+    {
+      "serviceNo": "6545",
+      "serviceType": "Super Luxury",
+      "destination": "Chennai",
+      "leavesAt": "18:15:00",
+      "leavesAt24": "18:15",
+      "leavesAtLabel": "6:15 PM"
+    },
+    {
+      "serviceNo": "6547",
+      "serviceType": "Super Luxury",
+      "destination": "Allagadda",
+      "leavesAt": "04:45:00",
+      "leavesAt24": "04:45",
+      "leavesAtLabel": "4:45 AM"
+    },
+    {
+      "serviceNo": "6551",
+      "serviceType": "Super Luxury",
+      "destination": "Allagadda",
+      "leavesAt": "05:45:00",
+      "leavesAt24": "05:45",
+      "leavesAtLabel": "5:45 AM"
+    },
+    {
+      "serviceNo": "6557",
+      "serviceType": "Super Luxury",
+      "destination": "Bengaluru(Majestic)",
+      "leavesAt": "19:45:00",
+      "leavesAt24": "19:45",
+      "leavesAtLabel": "7:45 PM"
+    },
+    {
+      "serviceNo": "6560",
+      "serviceType": "Super Luxury",
+      "destination": "Kurnool",
+      "leavesAt": "03:05:00",
+      "leavesAt24": "03:05",
+      "leavesAtLabel": "3:05 AM"
+    },
+    {
+      "serviceNo": "6585",
+      "serviceType": "Super Luxury",
+      "destination": "Bengaluru Shanthi Nagar Bmtc Bs",
+      "leavesAt": "19:30:00",
+      "leavesAt24": "19:30",
+      "leavesAtLabel": "7:30 PM"
+    },
+    {
+      "serviceNo": "6607",
+      "serviceType": "Super Luxury",
+      "destination": "Tirupathi",
+      "leavesAt": "22:30:00",
+      "leavesAt24": "22:30",
+      "leavesAtLabel": "10:30 PM"
+    },
+    {
+      "serviceNo": "6610",
+      "serviceType": "Super Luxury",
+      "destination": "Atmakur (K)",
+      "leavesAt": "04:00:00",
+      "leavesAt24": "04:00",
+      "leavesAtLabel": "4:00 AM"
+    },
+    {
+      "serviceNo": "6720",
+      "serviceType": "Super Luxury",
+      "destination": "Kalyandurgam",
+      "leavesAt": "03:45:00",
+      "leavesAt24": "03:45",
+      "leavesAtLabel": "3:45 AM"
+    },
+    {
+      "serviceNo": "6795",
+      "serviceType": "Super Luxury",
+      "destination": "Vijayawada",
+      "leavesAt": "01:30:00",
+      "leavesAt24": "01:30",
+      "leavesAtLabel": "1:30 AM"
+    },
+    {
+      "serviceNo": "6796",
+      "serviceType": "Super Luxury",
+      "destination": "Hindupur",
+      "leavesAt": "05:15:00",
+      "leavesAt24": "05:15",
+      "leavesAtLabel": "5:15 AM"
+    },
+    {
+      "serviceNo": "6804",
+      "serviceType": "Super Luxury",
+      "destination": "Hindupur",
+      "leavesAt": "01:30:00",
+      "leavesAt24": "01:30",
+      "leavesAtLabel": "1:30 AM"
+    },
+    {
+      "serviceNo": "6900",
+      "serviceType": "Express",
+      "destination": "Ongole",
+      "leavesAt": "20:30:00",
+      "leavesAt24": "20:30",
+      "leavesAtLabel": "8:30 PM"
+    },
+    {
+      "serviceNo": "6966",
+      "serviceType": "Super Luxury",
+      "destination": "Anantapur",
+      "leavesAt": "03:00:00",
+      "leavesAt24": "03:00",
+      "leavesAtLabel": "3:00 AM"
+    },
+    {
+      "serviceNo": "7649",
+      "serviceType": "Express",
+      "destination": "Tirupathi",
+      "leavesAt": "00:15:00",
+      "leavesAt24": "00:15",
+      "leavesAtLabel": "12:15 AM"
+    },
+    {
+      "serviceNo": "9259",
+      "serviceType": "Super Luxury",
+      "destination": "Kadapa",
+      "leavesAt": "12:15:00",
+      "leavesAt24": "12:15",
+      "leavesAtLabel": "12:15 PM"
+    },
+    {
+      "serviceNo": "9262",
+      "serviceType": "Deluxe",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "09:30:00",
+      "leavesAt24": "09:30",
+      "leavesAtLabel": "9:30 AM"
+    },
+    {
+      "serviceNo": "9264",
+      "serviceType": "Super Luxury",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "13:15:00",
+      "leavesAt24": "13:15",
+      "leavesAtLabel": "1:15 PM"
+    },
+    {
+      "serviceNo": "9271",
+      "serviceType": "Deluxe",
+      "destination": "Kadapa",
+      "leavesAt": "13:45:00",
+      "leavesAt24": "13:45",
+      "leavesAtLabel": "1:45 PM"
+    },
+    {
+      "serviceNo": "51205",
+      "serviceType": "Super Luxury",
+      "destination": "Kanchi",
+      "leavesAt": "21:15:00",
+      "leavesAt24": "21:15",
+      "leavesAtLabel": "9:15 PM"
+    },
+    {
+      "serviceNo": "51253",
+      "serviceType": "Deluxe",
+      "destination": "Allagadda",
+      "leavesAt": "04:05:00",
+      "leavesAt24": "04:05",
+      "leavesAtLabel": "4:05 AM"
+    },
+    {
+      "serviceNo": "51255",
+      "serviceType": "Deluxe",
+      "destination": "Allagadda",
+      "leavesAt": "05:05:00",
+      "leavesAt24": "05:05",
+      "leavesAtLabel": "5:05 AM"
+    },
+    {
+      "serviceNo": "51256",
+      "serviceType": "Deluxe",
+      "destination": "Kphb Colony",
+      "leavesAt": "22:00:00",
+      "leavesAt24": "22:00",
+      "leavesAtLabel": "10:00 PM"
+    },
+    {
+      "serviceNo": "51314",
+      "serviceType": "Super Luxury",
+      "destination": "Atmakur (K)",
+      "leavesAt": "12:45:00",
+      "leavesAt24": "12:45",
+      "leavesAtLabel": "12:45 PM"
+    },
+    {
+      "serviceNo": "51504",
+      "serviceType": "Express",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "06:30:00",
+      "leavesAt24": "06:30",
+      "leavesAtLabel": "6:30 AM"
+    },
+    {
+      "serviceNo": "51506",
+      "serviceType": "Express",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "08:05:00",
+      "leavesAt24": "08:05",
+      "leavesAtLabel": "8:05 AM"
+    },
+    {
+      "serviceNo": "51510",
+      "serviceType": "Express",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "13:20:00",
+      "leavesAt24": "13:20",
+      "leavesAtLabel": "1:20 PM"
+    },
+    {
+      "serviceNo": "51518",
+      "serviceType": "Express",
+      "destination": "Srisailam",
+      "leavesAt": "06:45:00",
+      "leavesAt24": "06:45",
+      "leavesAtLabel": "6:45 AM"
+    },
+    {
+      "serviceNo": "51520",
+      "serviceType": "Express",
+      "destination": "Srisailam",
+      "leavesAt": "08:30:00",
+      "leavesAt24": "08:30",
+      "leavesAtLabel": "8:30 AM"
+    },
+    {
+      "serviceNo": "51521",
+      "serviceType": "Express",
+      "destination": "Mahanandi",
+      "leavesAt": "19:15:00",
+      "leavesAt24": "19:15",
+      "leavesAtLabel": "7:15 PM"
+    },
+    {
+      "serviceNo": "51206",
+      "serviceType": "Super Luxury",
+      "destination": "Mantralayam",
+      "leavesAt": "23:45:00",
+      "leavesAt24": "23:45",
+      "leavesAtLabel": "11:45 PM"
+    },
+    {
+      "serviceNo": "51502",
+      "serviceType": "Express",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "05:30:00",
+      "leavesAt24": "05:30",
+      "leavesAtLabel": "5:30 AM"
+    },
+    {
+      "serviceNo": "51508",
+      "serviceType": "Express",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "18:00:00",
+      "leavesAt24": "18:00",
+      "leavesAtLabel": "6:00 PM"
+    },
+    {
+      "serviceNo": "51522",
+      "serviceType": "Express",
+      "destination": "Srisailam",
+      "leavesAt": "15:45:00",
+      "leavesAt24": "15:45",
+      "leavesAtLabel": "3:45 PM"
+    },
+    {
+      "serviceNo": "6203",
+      "serviceType": "Super Luxury",
+      "destination": "Badvel",
+      "leavesAt": "02:05:00",
+      "leavesAt24": "02:05",
+      "leavesAtLabel": "2:05 AM"
+    },
+    {
+      "serviceNo": "6297",
+      "serviceType": "Super Luxury",
+      "destination": "Kurnool",
+      "leavesAt": "01:30:00",
+      "leavesAt24": "01:30",
+      "leavesAtLabel": "1:30 AM"
+    },
+    {
+      "serviceNo": "6384",
+      "serviceType": "Deluxe",
+      "destination": "Nellore",
+      "leavesAt": "22:30:00",
+      "leavesAt24": "22:30",
+      "leavesAtLabel": "10:30 PM"
+    },
+    {
+      "serviceNo": "6415",
+      "serviceType": "Super Luxury",
+      "destination": "Kphb Colony",
+      "leavesAt": "10:00:00",
+      "leavesAt24": "10:00",
+      "leavesAtLabel": "10:00 AM"
+    },
+    {
+      "serviceNo": "6420",
+      "serviceType": "Super Luxury",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "14:10:00",
+      "leavesAt24": "14:10",
+      "leavesAtLabel": "2:10 PM"
+    },
+    {
+      "serviceNo": "6426",
+      "serviceType": "Deluxe",
+      "destination": "Hyderabad Mgbs",
+      "leavesAt": "13:40:00",
+      "leavesAt24": "13:40",
+      "leavesAtLabel": "1:40 PM"
+    },
+    {
+      "serviceNo": "6457",
+      "serviceType": "Super Luxury",
+      "destination": "Bengaluru Shanthi Nagar Bmtc Bs",
+      "leavesAt": "19:00:00",
+      "leavesAt24": "19:00",
+      "leavesAtLabel": "7:00 PM"
+    },
+    {
+      "serviceNo": "6550",
+      "serviceType": "Super Luxury",
+      "destination": "Allagadda",
+      "leavesAt": "13:20:00",
+      "leavesAt24": "13:20",
+      "leavesAtLabel": "1:20 PM"
+    }
+  ]
+}

@@ -23,6 +23,8 @@ import {
   registerProfile,
   demoLogin,
 } from '../controllers/storeController.js'
+import { getTimetable } from '../controllers/timetableController.js'
+import { getServices } from '../controllers/servicesController.js'
 
 const router = Router()
 
@@ -32,6 +34,8 @@ router.get('/buses/:id', getBusById)
 router.get('/routes', listRoutes)
 router.get('/routes/:id', getRouteById)
 router.get('/stops', listStops)
+router.get('/timetable', getTimetable)
+router.get('/services', getServices)
 router.get('/buses/:id/location', getLocation)
 
 // Driver-only tracking endpoints. The controller verifies bus assignment.

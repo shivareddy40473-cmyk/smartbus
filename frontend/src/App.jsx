@@ -2,6 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import PassengerDashboard from './pages/PassengerDashboard'
 import DriverDashboard from './pages/DriverDashboard'
 import AdminDashboard from './pages/AdminDashboard'
+import TimetablePage from './pages/TimetablePage'
+import ServicesPage from './pages/ServicesPage'
 import { ADMIN, PASSENGER, DRIVERS } from './data/sampleData'
 import { useDemoData } from './hooks/useDemoData'
 import {
@@ -471,8 +473,9 @@ export default function App() {
           <div className="space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex flex-wrap gap-2">
-                {['passenger', 'driver', 'admin'].map((tab) => {
-                  const allowed = user.role === 'admin' ? true : tab === user.role
+                {['passenger', 'driver', 'admin', 'timetable', 'services'].map((tab) => {
+                  const publicTab = tab === 'timetable' || tab === 'services'
+                  const allowed = publicTab || (user.role === 'admin' ? true : tab === user.role)
                   const active = activeTab === tab
                   return (
                     <button
@@ -502,6 +505,8 @@ export default function App() {
             {activeTab === 'passenger' && <PassengerDashboard state={state} />}
             {activeTab === 'driver' && <DriverDashboard user={user} state={state} mode={mode} />}
             {activeTab === 'admin' && <AdminDashboard state={state} mode={mode} />}
+            {activeTab === 'timetable' && <TimetablePage />}
+            {activeTab === 'services' && <ServicesPage />}
           </div>
         )}
       </main>

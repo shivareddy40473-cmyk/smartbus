@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import BusMap from '../maps/BusMap'
 import StatusBadge from '../components/StatusBadge'
 import StatCard from '../components/StatCard'
+import ServicesExplorer, { allServices as busServices, servicesSource } from '../components/ServicesExplorer'
 import { estimateEtaMinutes, formatLastUpdated, freshnessStatus } from '../services/locationSimulator'
 
 function formatAge(ageMs) {
@@ -175,6 +176,8 @@ export default function PassengerDashboard({ state }) {
               selectedBusId={selectedBus?.busId}
               onSelectBus={setSelectedBusId}
               routeStops={routeStops}
+              routes={routes}
+              stops={stops}
               height={520}
             />
           </div>
@@ -227,6 +230,17 @@ export default function PassengerDashboard({ state }) {
           </div>
         </section>
       </div>
+
+      <section className="rounded-xl border border-slate-200 bg-white p-4 shadow-panel">
+        <div className="mb-3">
+          <h2 className="text-base font-semibold text-slate-900">All bus services</h2>
+          <p className="text-sm text-slate-500">
+            All {busServices.length} bus services with destinations and departure times. Source:{' '}
+            <span className="font-medium text-slate-700">{servicesSource}</span>.
+          </p>
+        </div>
+        <ServicesExplorer idPrefix="passenger-service" />
+      </section>
     </div>
   )
 }

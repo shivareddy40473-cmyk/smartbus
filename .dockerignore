@@ -1,0 +1,16 @@
+.git
+node_modules
+**/node_modules
+frontend/dist
+frontend/dist-pages
+*.log
+.env
+.env.local
+.env.*.local
+e2e
+datasets
+docs
+firebase
+firebase.json
+render.yaml
+.DS_Store

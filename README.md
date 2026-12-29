@@ -21,7 +21,7 @@ The Firebase live mode and Express backend are included in the repository, but t
 
 - **Passenger dashboard:** search by bus number, bus ID, route name, or route ID; interactive map; bus details; last-updated time and age; route stop list; approximate ETA to stops and the end stop when tracking and speed data are available; clear stale or unavailable messages.
 - **Driver dashboard:** assigned bus and route; Start/Stop tracking controls; browser GPS permission status; last successful update; visible tracking state; throttled GPS uploads (5 seconds by default); clear messages for denied, unavailable, or failed GPS.
-- **Administrator dashboard:** create and edit buses, drivers, routes, and stops; assign drivers to buses; inspect active-tracking counts; remove buses and clear assignments.
+- **Bus services and timetable:** every passenger can open the **Services** tab or the "All bus services" section on the passenger dashboard to see all 128 bus services (number, bus type, destination, departure time) and filter them. The **Timetable** tab shows the 38 college transport routes and 533 stops from the student transport timetable. The map also draws every demo route at the same time.
 - **Express API:** bus, route, stop, location, tracking, auth profile, and admin endpoints with role checks and input validation. Only the driver assigned to a bus can send its location.
 - **Firebase mode:** verifies Firebase ID tokens on the server, reads the role and driver assignment from trusted Realtime Database records, stores only the latest location per bus, and lets the frontend subscribe to `/busLocations` for live map updates.
 - **Least-privilege rules:** `firebase/database.rules.json` allows only admins to manage data and only assigned drivers or admins to write bus locations. Passengers cannot write locations.
@@ -32,11 +32,11 @@ The Firebase live mode and Express backend are included in the repository, but t
 Live-Bus-Tracking/
 ├── frontend/                     # React + Vite app
 │   ├── src/
-│   │   ├── components/           # StatCard, StatusBadge
-│   │   ├── data/                 # Sample demo data
+│   │   ├── components/           # StatCard, StatusBadge, ServicesExplorer
+│   │   ├── data/                 # Sample demo data, services.json, timetable.json
 │   │   ├── hooks/                # Data subscription/refresh hook
 │   │   ├── maps/                 # Leaflet map
-│   │   ├── pages/                # Passenger, Driver, Admin dashboards
+│   │   ├── pages/                # Passenger, Driver, Admin dashboards, Timetable, Services
 │   │   ├── services/             # API, demo store, Firebase, GPS simulator
 │   │   └── App.jsx
 │   └── vite.config.js
@@ -51,7 +51,8 @@ Live-Bus-Tracking/
 ├── firebase/
 │   └── database.rules.json       # Realtime Database security rules
 ├── docs/                         # PRD and TRD
-├── datasets/                     # Placeholder for historical Kaggle analysis only
+├── datasets/                     # Parsed student timetable (processed/timetable.json)
+├── scripts/                      # Python parsers for the service list and timetable PDF
 ├── .env.example
 ├── firebase.json
 ├── render.yaml                   # Render Blueprint for the full-stack deployment
@@ -242,7 +243,7 @@ Only the latest location for each bus is stored. The application does not keep a
 
 ## API summary
 
-Public reads: `GET /api/buses`, `GET /api/buses/:id`, `GET /api/routes`, `GET /api/routes/:id`, `GET /api/stops`, `GET /api/buses/:id/location`.
+Public reads: `GET /api/buses`, `GET /api/buses/:id`, `GET /api/routes`, `GET /api/routes/:id`, `GET /api/stops`, `GET /api/buses/:id/location`, `GET /api/services`, `GET /api/timetable`.
 
 Authentication helpers: `POST /api/auth/login` (demo only), `GET /api/auth/me` (authenticated), `POST /api/auth/register` (authenticated, passenger profile).
 
@@ -275,7 +276,7 @@ On Windows Git Bash, set `CHROME_PATH` if Chrome is not in a standard location.
 
 ### Automated coverage
 
-- API: public reads; unauthenticated, passenger, admin, and unassigned-driver location posts; assigned-driver updates with server timestamps; invalid coordinates and telemetry; inactive-bus rejection; malformed JSON; tracking start/stop permissions; admin authorization; bus create/update/delete; driver assignment and reassignment; driver/route/stop CRUD; passenger registration; CORS allowlist; production refusal of demo auth and missing Firebase config.
+- API: public reads (including the bus service list and the student timetable); unauthenticated, passenger, admin, and unassigned-driver location posts; assigned-driver updates with server timestamps; invalid coordinates and telemetry; inactive-bus rejection; malformed JSON; tracking start/stop permissions; admin authorization; bus create/update/delete; driver assignment and reassignment; driver/route/stop CRUD; passenger registration; CORS allowlist; production refusal of demo auth and missing Firebase config.
 - Browser, local demo: landing page; passenger search by bus number and route; bus details; map markers and route stops; approximate ETA; stale and unavailable warnings; no-result search; driver GPS permission granted, denied, and unsupported; Start/Stop/Start tracking; persistence across reload; reset demo data; admin CRUD, duplicate rejection, invalid stop coordinates, assignment clearing; mobile width overflow check.
 - Browser, backend demo: API-backed data and live movement; unassigned driver disabled controls; browser GPS upload, simulator non-overwrite, stop/resume; denied-permission message; admin changes checked through the API and after reload.
 - Production guard: the server exits if started with `NODE_ENV=production` and `DEMO_AUTH=true`, or without Firebase Admin credentials.

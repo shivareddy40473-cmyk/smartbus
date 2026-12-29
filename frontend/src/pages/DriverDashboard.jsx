@@ -255,6 +255,8 @@ export default function DriverDashboard({ user, state, mode = 'local-demo' }) {
               locations={locations}
               selectedBusId={assignedBus?.busId}
               routeStops={routeStops}
+              routes={routes}
+              stops={stops}
               height={520}
             />
           </div>

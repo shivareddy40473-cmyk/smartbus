@@ -1,0 +1,4156 @@
+{
+  "source": "STUDENTS-TRANSPORT-TIME-TABLE-2019-20.pdf",
+  "title": "Student Transport Time Table 2019-20",
+  "institution": "CBIT",
+  "routes": [
+    {
+      "routeId": "R15",
+      "routeNumber": "15",
+      "area": "UPPAL",
+      "rawTitle": "Route – 15 (UPPAL)",
+      "routeName": "Route 15 - UPPAL",
+      "note": "",
+      "timetablePage": 1,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Uppal Depot",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.10 AM",
+          "time24": "07:10"
+        },
+        {
+          "seq": 2,
+          "stopName": "Uppal Xroads",
+          "landmark": "X road Signal",
+          "timeLabel": "7.20",
+          "time24": "07:20"
+        },
+        {
+          "seq": 3,
+          "stopName": "Survey of India",
+          "landmark": "Opp. to Survey of India",
+          "timeLabel": "7.25",
+          "time24": "07:25"
+        },
+        {
+          "seq": 4,
+          "stopName": "Habsiguda",
+          "landmark": "Street no. 8 x roads",
+          "timeLabel": "7.30",
+          "time24": "07:30"
+        },
+        {
+          "seq": 5,
+          "stopName": "Tarnaka x roads",
+          "landmark": "BSNL Exchange",
+          "timeLabel": "7.35",
+          "time24": "07:35"
+        },
+        {
+          "seq": 6,
+          "stopName": "Vidyanagar (SVES)",
+          "landmark": "Bus stop (Andhra Mahilasabha)",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 7,
+          "stopName": "Nallakunta",
+          "landmark": "Vishal book stall",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 8,
+          "stopName": "Fever hospital",
+          "landmark": "Opposite fever hospital",
+          "timeLabel": "7.52",
+          "time24": "07:52"
+        },
+        {
+          "seq": 9,
+          "stopName": "Barkatpura",
+          "landmark": "Raghavendra swamy temple road",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 10,
+          "stopName": "Narayanguda",
+          "landmark": "Agrawala",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 11,
+          "stopName": "Himayath nagar",
+          "landmark": "Food world",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 12,
+          "stopName": "Lakdi ka pool",
+          "landmark": "Dwaraka hotel",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 13,
+          "stopName": "Masab Tank",
+          "landmark": "PTI building",
+          "timeLabel": "8.13",
+          "time24": "08:13"
+        },
+        {
+          "seq": 14,
+          "stopName": "NMDC",
+          "landmark": "After Madhur sweets",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 15,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 16,
+          "stopName": "Kakatiya Nagar",
+          "landmark": "Olive hospital",
+          "timeLabel": "8.25",
+          "time24": "08:25"
+        },
+        {
+          "seq": 17,
+          "stopName": "Langarhouse",
+          "landmark": "POchamma Temple",
+          "timeLabel": "8.30",
+          "time24": "08:30"
+        },
+        {
+          "seq": 18,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R19",
+      "routeNumber": "19",
+      "area": "UPPAL",
+      "rawTitle": "Route – 19 (UPPAL)",
+      "routeName": "Route 19 - UPPAL",
+      "note": "",
+      "timetablePage": 1,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Uppal",
+          "landmark": "",
+          "timeLabel": "7.15 AM",
+          "time24": "07:15"
+        },
+        {
+          "seq": 2,
+          "stopName": "Moder n Bakery",
+          "landmark": "Modern Bakery Bus stop",
+          "timeLabel": "7.20",
+          "time24": "07:20"
+        },
+        {
+          "seq": 3,
+          "stopName": "Church",
+          "landmark": "Church Gate",
+          "timeLabel": "7.23",
+          "time24": "07:23"
+        },
+        {
+          "seq": 4,
+          "stopName": "Ramanthapur",
+          "landmark": "Opp. Public School",
+          "timeLabel": "7.28",
+          "time24": "07:28"
+        },
+        {
+          "seq": 5,
+          "stopName": "Amberpet",
+          "landmark": "Opp. TV Studio",
+          "timeLabel": "7.30",
+          "time24": "07:30"
+        },
+        {
+          "seq": 6,
+          "stopName": "Amberpet",
+          "landmark": "Irani Hotel",
+          "timeLabel": "7.35",
+          "time24": "07:35"
+        },
+        {
+          "seq": 7,
+          "stopName": "6 No.",
+          "landmark": "Domino's",
+          "timeLabel": "7.38",
+          "time24": "07:38"
+        },
+        {
+          "seq": 8,
+          "stopName": "Syndicate bank",
+          "landmark": "at the bank",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 9,
+          "stopName": "Vidyanagar (SVES)",
+          "landmark": "Bus stop",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 10,
+          "stopName": "Nallakunta",
+          "landmark": "Vishal book stall",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 11,
+          "stopName": "Fever hospital",
+          "landmark": "Opposite fever hospital",
+          "timeLabel": "7.52",
+          "time24": "07:52"
+        },
+        {
+          "seq": 12,
+          "stopName": "Barkatpura",
+          "landmark": "Ragavendra swamy temple road",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 13,
+          "stopName": "Narayanguda",
+          "landmark": "Agrawala sweets",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 14,
+          "stopName": "Himayath nagar",
+          "landmark": "Food world",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 15,
+          "stopName": "Lakdi ka pool",
+          "landmark": "Dwaraka hotel",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 16,
+          "stopName": "Masab Tank",
+          "landmark": "Near Aeroexpress bus stop",
+          "timeLabel": "8.13",
+          "time24": "08:13"
+        },
+        {
+          "seq": 17,
+          "stopName": "NMDC",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 18,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 19,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R28",
+      "routeNumber": "28",
+      "area": "SECUNDERABAD",
+      "rawTitle": "Route – 28 (SECUNDERABAD)",
+      "routeName": "Route 28 - SECUNDERABAD",
+      "note": "",
+      "timetablePage": 2,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "ISKCON",
+          "landmark": "Himalaya books",
+          "timeLabel": "7.20 AM",
+          "time24": "07:20"
+        },
+        {
+          "seq": 2,
+          "stopName": "Patny",
+          "landmark": "Police Station",
+          "timeLabel": "7.25",
+          "time24": "07:25"
+        },
+        {
+          "seq": 3,
+          "stopName": "Paradise",
+          "landmark": "Fire station",
+          "timeLabel": "7.30",
+          "time24": "07:30"
+        },
+        {
+          "seq": 4,
+          "stopName": "Airport",
+          "landmark": "Andhra Bank",
+          "timeLabel": "7.36",
+          "time24": "07:36"
+        },
+        {
+          "seq": 5,
+          "stopName": "HPS",
+          "landmark": "Pantaloons",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 6,
+          "stopName": "Life style",
+          "landmark": "Mebas",
+          "timeLabel": "7.43",
+          "time24": "07:43"
+        },
+        {
+          "seq": 7,
+          "stopName": "JVR park",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 8,
+          "stopName": "Care hospital",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.53",
+          "time24": "07:53"
+        },
+        {
+          "seq": 9,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.03",
+          "time24": "08:03"
+        },
+        {
+          "seq": 10,
+          "stopName": "Tolichowki",
+          "landmark": "RTA office",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 11,
+          "stopName": "Tolichowki cross road",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.12",
+          "time24": "08:12"
+        },
+        {
+          "seq": 12,
+          "stopName": "Narayanamma college",
+          "landmark": "Kaman",
+          "timeLabel": "8.17",
+          "time24": "08:17"
+        },
+        {
+          "seq": 13,
+          "stopName": "Dargah",
+          "landmark": "After signal",
+          "timeLabel": "8.22",
+          "time24": "08:22"
+        },
+        {
+          "seq": 14,
+          "stopName": "Delhi Public School",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.28",
+          "time24": "08:28"
+        },
+        {
+          "seq": 15,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R29",
+      "routeNumber": "29",
+      "area": "AS RAO NAGAR,ECIL",
+      "rawTitle": "Route – 29 (AS RAO NAGAR,ECIL)",
+      "routeName": "Route 29 - AS RAO NAGAR,ECIL",
+      "note": "",
+      "timetablePage": 2,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Radhika (ECIL)",
+          "landmark": "Radhika Theatre",
+          "timeLabel": "7.10 AM",
+          "time24": "07:10"
+        },
+        {
+          "seq": 2,
+          "stopName": "Officers colony",
+          "landmark": "Before bus stop",
+          "timeLabel": "7.04",
+          "time24": "07:04"
+        },
+        {
+          "seq": 3,
+          "stopName": "Sainikpuri x Road",
+          "landmark": "After Signals",
+          "timeLabel": "7.07",
+          "time24": "07:07"
+        },
+        {
+          "seq": 4,
+          "stopName": "Neredmet x Road",
+          "landmark": "After turning",
+          "timeLabel": "7.11",
+          "time24": "07:11"
+        },
+        {
+          "seq": 5,
+          "stopName": "Vinayak Nagar",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.14",
+          "time24": "07:14"
+        },
+        {
+          "seq": 6,
+          "stopName": "Krupa Complex",
+          "landmark": "Mini bus stop",
+          "timeLabel": "7.16",
+          "time24": "07:16"
+        },
+        {
+          "seq": 7,
+          "stopName": "Safilguda x roads",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.18",
+          "time24": "07:18"
+        },
+        {
+          "seq": 8,
+          "stopName": "Anandbagh",
+          "landmark": "After signals",
+          "timeLabel": "7.21",
+          "time24": "07:21"
+        },
+        {
+          "seq": 9,
+          "stopName": "Anutex -Malkajgiri",
+          "landmark": "Opp. Anutex",
+          "timeLabel": "7.25",
+          "time24": "07:25"
+        },
+        {
+          "seq": 10,
+          "stopName": "Sai Ram Theatre",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.28",
+          "time24": "07:28"
+        },
+        {
+          "seq": 11,
+          "stopName": "Mettuguda",
+          "landmark": "Before the signal",
+          "timeLabel": "7.34",
+          "time24": "07:34"
+        },
+        {
+          "seq": 12,
+          "stopName": "Chilakalaguda",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.38",
+          "time24": "07:38"
+        },
+        {
+          "seq": 13,
+          "stopName": "Padmarao Nagar",
+          "landmark": "Near Park Bus stop",
+          "timeLabel": "7.43",
+          "time24": "07:43"
+        },
+        {
+          "seq": 14,
+          "stopName": "Musheerabad",
+          "landmark": "Durgamma Temple",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 15,
+          "stopName": "Golkonda X Roads",
+          "landmark": "Gurunanak Care Hospital",
+          "timeLabel": "7.48",
+          "time24": "07:48"
+        },
+        {
+          "seq": 16,
+          "stopName": "Lepakshi",
+          "landmark": "Lepakshi",
+          "timeLabel": "7.51",
+          "time24": "07:51"
+        },
+        {
+          "seq": 17,
+          "stopName": "RTC X Roads",
+          "landmark": "Hanuman Temple",
+          "timeLabel": "7.54",
+          "time24": "07:54"
+        },
+        {
+          "seq": 18,
+          "stopName": "Ashok Nagar",
+          "landmark": "Before Signals at ATM",
+          "timeLabel": "7.57",
+          "time24": "07:57"
+        },
+        {
+          "seq": 19,
+          "stopName": "Indira Park",
+          "landmark": "Before Signals Oriental ATM",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 20,
+          "stopName": "Mehidipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 21,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R39",
+      "routeNumber": "39",
+      "area": "L B NAGAR",
+      "rawTitle": "Route – 39 (L B NAGAR)",
+      "routeName": "Route 39 - L B NAGAR",
+      "note": "",
+      "timetablePage": 3,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "L B Nagar",
+          "landmark": "Hanuman Temple",
+          "timeLabel": "7.15 AM",
+          "time24": "07:15"
+        },
+        {
+          "seq": 2,
+          "stopName": "Astalakshmi Temple",
+          "landmark": "Opp. Kaman",
+          "timeLabel": "7.21",
+          "time24": "07:21"
+        },
+        {
+          "seq": 3,
+          "stopName": "Kothapet Fruit Market",
+          "landmark": "Andhra Bank",
+          "timeLabel": "7.27",
+          "time24": "07:27"
+        },
+        {
+          "seq": 4,
+          "stopName": "Chaitanyapuri",
+          "landmark": "Puspha Gardens",
+          "timeLabel": "7.31",
+          "time24": "07:31"
+        },
+        {
+          "seq": 5,
+          "stopName": "Dilsukh Nagar",
+          "landmark": "KMs Brand Street",
+          "timeLabel": "7.35",
+          "time24": "07:35"
+        },
+        {
+          "seq": 6,
+          "stopName": "Moosarambagh",
+          "landmark": "After the signal",
+          "timeLabel": "7.38",
+          "time24": "07:38"
+        },
+        {
+          "seq": 7,
+          "stopName": "Malakpet",
+          "landmark": "Before Super Bazar bus stop",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 8,
+          "stopName": "Nalgonda x Roads",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 9,
+          "stopName": "Chaderghat",
+          "landmark": "Near Chaderghat signal",
+          "timeLabel": "7.47",
+          "time24": "07:47"
+        },
+        {
+          "seq": 10,
+          "stopName": "Koti",
+          "landmark": "Neelkamal, after RTC bus stops",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 11,
+          "stopName": "Nampally/Abids",
+          "landmark": "Opp. Chermas",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 12,
+          "stopName": "Lakdi – Ka – Pool",
+          "landmark": "Saifabad Police Station",
+          "timeLabel": "8.08",
+          "time24": "08:08"
+        },
+        {
+          "seq": 13,
+          "stopName": "N M D C",
+          "landmark": "After Madhur sweets",
+          "timeLabel": "8.13",
+          "time24": "08:13"
+        },
+        {
+          "seq": 14,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.18",
+          "time24": "08:18"
+        },
+        {
+          "seq": 15,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R49",
+      "routeNumber": "49",
+      "area": "CHAMPAPET",
+      "rawTitle": "Route – 49 (CHAMPAPET)",
+      "routeName": "Route 49 - CHAMPAPET",
+      "note": "",
+      "timetablePage": 3,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "L.B.Nagar",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.25 AM",
+          "time24": "07:25"
+        },
+        {
+          "seq": 2,
+          "stopName": "Sagar Ring Road",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.30",
+          "time24": "07:30"
+        },
+        {
+          "seq": 3,
+          "stopName": "Biramalguda",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.35",
+          "time24": "07:35"
+        },
+        {
+          "seq": 4,
+          "stopName": "Kharmanghat",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 5,
+          "stopName": "Green park colony",
+          "landmark": "Arch",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 6,
+          "stopName": "Champapet",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.49",
+          "time24": "07:49"
+        },
+        {
+          "seq": 7,
+          "stopName": "IS Sadan",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.53",
+          "time24": "07:53"
+        },
+        {
+          "seq": 8,
+          "stopName": "Santhosh Nagar",
+          "landmark": "Yadagiri Theatre",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 9,
+          "stopName": "DRDL",
+          "landmark": "SBH ATM",
+          "timeLabel": "7.58",
+          "time24": "07:58"
+        },
+        {
+          "seq": 10,
+          "stopName": "Chandrayangutta",
+          "landmark": "Near Bus stop",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 11,
+          "stopName": "Aramghar ring road",
+          "landmark": "Underground last ending",
+          "timeLabel": "8.12",
+          "time24": "08:12"
+        },
+        {
+          "seq": 12,
+          "stopName": "Upperpally",
+          "landmark": "Piller No.179",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 13,
+          "stopName": "Attapur",
+          "landmark": "Near Signals",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 14,
+          "stopName": "Attapur",
+          "landmark": "Janapriya Junction",
+          "timeLabel": "8.25",
+          "time24": "08:25"
+        },
+        {
+          "seq": 15,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R59",
+      "routeNumber": "59",
+      "area": "ESI-YG",
+      "rawTitle": "Route – 59 (ESI-YG)",
+      "routeName": "Route 59 - ESI-YG",
+      "note": "",
+      "timetablePage": 4,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Bharath Nagar",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.15 AM",
+          "time24": "07:15"
+        },
+        {
+          "seq": 2,
+          "stopName": "Erragadda",
+          "landmark": "Opp. Gokul theatre",
+          "timeLabel": "7.20",
+          "time24": "07:20"
+        },
+        {
+          "seq": 3,
+          "stopName": "ESI",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.25",
+          "time24": "07:25"
+        },
+        {
+          "seq": 4,
+          "stopName": "S R Nagar",
+          "landmark": "Before Metro Rly Stn",
+          "timeLabel": "7.30",
+          "time24": "07:30"
+        },
+        {
+          "seq": 5,
+          "stopName": "Maitrivanam",
+          "landmark": "Near Saradhi studio",
+          "timeLabel": "7.33",
+          "time24": "07:33"
+        },
+        {
+          "seq": 6,
+          "stopName": "Yousufguda",
+          "landmark": "Hyderabad Rest",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 7,
+          "stopName": "Yousufguda Check Post",
+          "landmark": "Before turning",
+          "timeLabel": "7.44",
+          "time24": "07:44"
+        },
+        {
+          "seq": 8,
+          "stopName": "Krishna Nagar",
+          "landmark": "Bata",
+          "timeLabel": "7.48",
+          "time24": "07:48"
+        },
+        {
+          "seq": 9,
+          "stopName": "Venkatagiri",
+          "landmark": "Gate",
+          "timeLabel": "7.52",
+          "time24": "07:52"
+        },
+        {
+          "seq": 10,
+          "stopName": "Jubilee Check Post",
+          "landmark": "After Signal",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 11,
+          "stopName": "Peddamma Temple",
+          "landmark": "Near RTC bus stop",
+          "timeLabel": "8.07",
+          "time24": "08:07"
+        },
+        {
+          "seq": 12,
+          "stopName": "Madhapur",
+          "landmark": "Near police station",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 13,
+          "stopName": "Hi-tech city",
+          "landmark": "Near shilparamam bus stop",
+          "timeLabel": "8.22",
+          "time24": "08:22"
+        },
+        {
+          "seq": 14,
+          "stopName": "Kothaguda x roads",
+          "landmark": "After the signal",
+          "timeLabel": "8.32",
+          "time24": "08:32"
+        },
+        {
+          "seq": 15,
+          "stopName": "Gachibowli",
+          "landmark": "ORR",
+          "timeLabel": "8.35",
+          "time24": "08:35"
+        },
+        {
+          "seq": 16,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R61",
+      "routeNumber": "61",
+      "area": "MIYAPUR",
+      "rawTitle": "Route – 61 (MIYAPUR)",
+      "routeName": "Route 61 - MIYAPUR",
+      "note": "",
+      "timetablePage": 5,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Hydernagar",
+          "landmark": "Before RTC bus stop",
+          "timeLabel": "7.40 PM",
+          "time24": "07:40"
+        },
+        {
+          "seq": 2,
+          "stopName": "Miyapur",
+          "landmark": "Opp. Talkie town",
+          "timeLabel": "7.50 AM",
+          "time24": "07:50"
+        },
+        {
+          "seq": 3,
+          "stopName": "Huda Colony",
+          "landmark": "After the signals",
+          "timeLabel": "7.54",
+          "time24": "07:54"
+        },
+        {
+          "seq": 4,
+          "stopName": "Madina Guda",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.58",
+          "time24": "07:58"
+        },
+        {
+          "seq": 5,
+          "stopName": "Gangaram",
+          "landmark": "RS Brothers",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 6,
+          "stopName": "Chanda Nagar",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.06",
+          "time24": "08:06"
+        },
+        {
+          "seq": 7,
+          "stopName": "Lingampally",
+          "landmark": "Near Police Station",
+          "timeLabel": "8.13",
+          "time24": "08:13"
+        },
+        {
+          "seq": 8,
+          "stopName": "Railway Gate",
+          "landmark": "Gate",
+          "timeLabel": "8.17",
+          "time24": "08:17"
+        },
+        {
+          "seq": 9,
+          "stopName": "Gulmohar Park",
+          "landmark": "Opp. Gate",
+          "timeLabel": "8.24",
+          "time24": "08:24"
+        },
+        {
+          "seq": 10,
+          "stopName": "HCU",
+          "landmark": "Opp. HCU gate",
+          "timeLabel": "8.28",
+          "time24": "08:28"
+        },
+        {
+          "seq": 11,
+          "stopName": "Gachibowli stadium",
+          "landmark": "ORR",
+          "timeLabel": "8.33",
+          "time24": "08:33"
+        },
+        {
+          "seq": 12,
+          "stopName": "Indira Nagar",
+          "landmark": "BPCL Petrol pump",
+          "timeLabel": "8.35",
+          "time24": "08:35"
+        },
+        {
+          "seq": 13,
+          "stopName": "ORR",
+          "landmark": "After Signals",
+          "timeLabel": "8.37",
+          "time24": "08:37"
+        },
+        {
+          "seq": 14,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R69",
+      "routeNumber": "69",
+      "area": "JNTU",
+      "rawTitle": "Route – 69 (JNTU)",
+      "routeName": "Route 69 - JNTU",
+      "note": "",
+      "timetablePage": 5,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Kukatpally Y Junction",
+          "landmark": "D-mart",
+          "timeLabel": "7.20 AM",
+          "time24": "07:20"
+        },
+        {
+          "seq": 2,
+          "stopName": "Kukatpally",
+          "landmark": "Opp. BJP Office",
+          "timeLabel": "7.25",
+          "time24": "07:25"
+        },
+        {
+          "seq": 3,
+          "stopName": "KPHB",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.27",
+          "time24": "07:27"
+        },
+        {
+          "seq": 4,
+          "stopName": "JNTU",
+          "landmark": "After the bus stop",
+          "timeLabel": "7.33",
+          "time24": "07:33"
+        },
+        {
+          "seq": 5,
+          "stopName": "Nizampet",
+          "landmark": "BPCL petrol pump",
+          "timeLabel": "7.38",
+          "time24": "07:38"
+        },
+        {
+          "seq": 6,
+          "stopName": "Hydernagar",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 7,
+          "stopName": "Miyapur",
+          "landmark": "Opp. Talkie town",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 8,
+          "stopName": "Huda Colony",
+          "landmark": "After the signals",
+          "timeLabel": "7.54",
+          "time24": "07:54"
+        },
+        {
+          "seq": 9,
+          "stopName": "Madina Guda",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.58",
+          "time24": "07:58"
+        },
+        {
+          "seq": 10,
+          "stopName": "Chanda Nagar",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.06",
+          "time24": "08:06"
+        },
+        {
+          "seq": 11,
+          "stopName": "Lingampally",
+          "landmark": "Near Police Station",
+          "timeLabel": "8.13",
+          "time24": "08:13"
+        },
+        {
+          "seq": 12,
+          "stopName": "Railway Gate",
+          "landmark": "Gate",
+          "timeLabel": "8.17",
+          "time24": "08:17"
+        },
+        {
+          "seq": 13,
+          "stopName": "Gulmohar Park",
+          "landmark": "Opp. Gate",
+          "timeLabel": "8.24",
+          "time24": "08:24"
+        },
+        {
+          "seq": 14,
+          "stopName": "HCU",
+          "landmark": "Opp. HCU gate",
+          "timeLabel": "8.28",
+          "time24": "08:28"
+        },
+        {
+          "seq": 15,
+          "stopName": "Gachibowli stadium",
+          "landmark": "ORR",
+          "timeLabel": "8.33",
+          "time24": "08:33"
+        },
+        {
+          "seq": 16,
+          "stopName": "Indira Nagar",
+          "landmark": "BPCL Petrol pump",
+          "timeLabel": "8.35",
+          "time24": "08:35"
+        },
+        {
+          "seq": 17,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R10",
+      "routeNumber": "10",
+      "area": "AMBERPET",
+      "rawTitle": "Route – 10 (AMBERPET)",
+      "routeName": "Route 10 - AMBERPET",
+      "note": "",
+      "timetablePage": 6,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Ramanthapur Public School",
+          "landmark": "Opp. Public School",
+          "timeLabel": "7.25 AM",
+          "time24": "07:25"
+        },
+        {
+          "seq": 2,
+          "stopName": "T V Studio",
+          "landmark": "Opp. TV Studio",
+          "timeLabel": "7.27",
+          "time24": "07:27"
+        },
+        {
+          "seq": 3,
+          "stopName": "Amberpet",
+          "landmark": "Temple",
+          "timeLabel": "7.32",
+          "time24": "07:32"
+        },
+        {
+          "seq": 4,
+          "stopName": "6 no. Junction",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "7.38",
+          "time24": "07:38"
+        },
+        {
+          "seq": 5,
+          "stopName": "Syndicate bank",
+          "landmark": "at the bank",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 6,
+          "stopName": "Taruni",
+          "landmark": "Super Market",
+          "timeLabel": "7.42",
+          "time24": "07:42"
+        },
+        {
+          "seq": 7,
+          "stopName": "NCC airtel",
+          "landmark": "Near the office",
+          "timeLabel": "7.44",
+          "time24": "07:44"
+        },
+        {
+          "seq": 8,
+          "stopName": "SVE School",
+          "landmark": "Opp. SVE School",
+          "timeLabel": "7.47",
+          "time24": "07:47"
+        },
+        {
+          "seq": 9,
+          "stopName": "Vidya Nagar",
+          "landmark": "After X roads, near temple",
+          "timeLabel": "7.49",
+          "time24": "07:49"
+        },
+        {
+          "seq": 10,
+          "stopName": "VST",
+          "landmark": "After X roads",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 11,
+          "stopName": "RTC x roads",
+          "landmark": "After X roads",
+          "timeLabel": "7.56",
+          "time24": "07:56"
+        },
+        {
+          "seq": 12,
+          "stopName": "Gandhi nagar",
+          "landmark": "Near x roads",
+          "timeLabel": "7.58",
+          "time24": "07:58"
+        },
+        {
+          "seq": 13,
+          "stopName": "Ashok nagar",
+          "landmark": "Before signals",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 14,
+          "stopName": "Indira park",
+          "landmark": "Near the Indira Park x road",
+          "timeLabel": "8.02",
+          "time24": "08:02"
+        },
+        {
+          "seq": 15,
+          "stopName": "Lakdi-ka-pool",
+          "landmark": "Dwaraka hotel",
+          "timeLabel": "8.09",
+          "time24": "08:09"
+        },
+        {
+          "seq": 16,
+          "stopName": "NMDC",
+          "landmark": "After the bus stop",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 17,
+          "stopName": "Mehidipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 18,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R12-14",
+      "routeNumber": "12 & 14",
+      "area": "UPPAL",
+      "rawTitle": "Route – 12* & 14 (UPPAL)",
+      "routeName": "Route 12 & 14 - UPPAL",
+      "note": "*Bus 12 starts from Uppal Depot at 7.10 AM",
+      "timetablePage": 6,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Uppal x roads",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.25 AM",
+          "time24": "07:25"
+        },
+        {
+          "seq": 2,
+          "stopName": "Survey of India",
+          "landmark": "Opp. to Survey of India",
+          "timeLabel": "7.28",
+          "time24": "07:28"
+        },
+        {
+          "seq": 3,
+          "stopName": "Habsiguda",
+          "landmark": "Street no. 8 x roads",
+          "timeLabel": "7.30",
+          "time24": "07:30"
+        },
+        {
+          "seq": 4,
+          "stopName": "Tarnaka x roads",
+          "landmark": "Opposite Sanman",
+          "timeLabel": "7.35",
+          "time24": "07:35"
+        },
+        {
+          "seq": 5,
+          "stopName": "Vidyanagar (SVES)",
+          "landmark": "Bus stop (Andhra Mahilasabha)",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 6,
+          "stopName": "Nallakunta",
+          "landmark": "Vishal book stall",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 7,
+          "stopName": "Fever hospital",
+          "landmark": "Opposite fever hospital",
+          "timeLabel": "7.52",
+          "time24": "07:52"
+        },
+        {
+          "seq": 8,
+          "stopName": "Barkatpura",
+          "landmark": "Raghavendra swamy temple road",
+          "timeLabel": "7.57",
+          "time24": "07:57"
+        },
+        {
+          "seq": 9,
+          "stopName": "Narayanguda",
+          "landmark": "Agrawala",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 10,
+          "stopName": "Himayath nagar",
+          "landmark": "Food world",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 11,
+          "stopName": "Lakdi ka pool",
+          "landmark": "Dwaraka hotel",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 12,
+          "stopName": "Masab Tank",
+          "landmark": "Near Aeroexpress bus stop",
+          "timeLabel": "8.13",
+          "time24": "08:13"
+        },
+        {
+          "seq": 13,
+          "stopName": "NMDC",
+          "landmark": "After Madhur sweets",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 14,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 15,
+          "stopName": "Kakatiya Nagar",
+          "landmark": "Olive hospital",
+          "timeLabel": "8.25",
+          "time24": "08:25"
+        },
+        {
+          "seq": 16,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R16",
+      "routeNumber": "16",
+      "area": "TILAK NAGAR",
+      "rawTitle": "Route – 16 (TILAK NAGAR)",
+      "routeName": "Route 16 - TILAK NAGAR",
+      "note": "",
+      "timetablePage": 7,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "T V Studio",
+          "landmark": "Opp. TV Studio",
+          "timeLabel": "7.30 AM",
+          "time24": "07:30"
+        },
+        {
+          "seq": 2,
+          "stopName": "Amberpet",
+          "landmark": "Irani Hotel",
+          "timeLabel": "7.35",
+          "time24": "07:35"
+        },
+        {
+          "seq": 3,
+          "stopName": "Amberpet",
+          "landmark": "Temple",
+          "timeLabel": "7.37",
+          "time24": "07:37"
+        },
+        {
+          "seq": 4,
+          "stopName": "6 no. Junction",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 5,
+          "stopName": "Tilak Nagar",
+          "landmark": "Near RTC bus stop",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 6,
+          "stopName": "Fever hospital",
+          "landmark": "Opposite fever hospital",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 7,
+          "stopName": "Barkatpura",
+          "landmark": "Raghavendra swamy temple road",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 8,
+          "stopName": "Narayanguda",
+          "landmark": "Agrawala",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 9,
+          "stopName": "Himayath nagar",
+          "landmark": "Food world",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 10,
+          "stopName": "Lakdi ka pool",
+          "landmark": "Dwaraka hotel",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 11,
+          "stopName": "Masab Tank",
+          "landmark": "Near Aeroexp. bus stop",
+          "timeLabel": "8.13",
+          "time24": "08:13"
+        },
+        {
+          "seq": 12,
+          "stopName": "NMDC",
+          "landmark": "After Madhur sweets",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 13,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 14,
+          "stopName": "Kakatiya Nagar",
+          "landmark": "Olive hospital",
+          "timeLabel": "8.25",
+          "time24": "08:25"
+        },
+        {
+          "seq": 15,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R17",
+      "routeNumber": "17",
+      "area": "MALLAPUR",
+      "rawTitle": "Route – 17 (MALLAPUR)",
+      "routeName": "Route 17 - MALLAPUR",
+      "note": "",
+      "timetablePage": 8,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Mallapur",
+          "landmark": "Sri sri foot wear",
+          "timeLabel": "7.15 AM",
+          "time24": "07:15"
+        },
+        {
+          "seq": 2,
+          "stopName": "Nacharam",
+          "landmark": "RS Brothers",
+          "timeLabel": "7.20",
+          "time24": "07:20"
+        },
+        {
+          "seq": 3,
+          "stopName": "HMT Nagar",
+          "landmark": "HMT Kaman",
+          "timeLabel": "7.25",
+          "time24": "07:25"
+        },
+        {
+          "seq": 4,
+          "stopName": "Tarnaka",
+          "landmark": "Indian oil petrol bunk",
+          "timeLabel": "7.32",
+          "time24": "07:32"
+        },
+        {
+          "seq": 5,
+          "stopName": "Mettuguda",
+          "landmark": "Before church, RTC Bus Stop",
+          "timeLabel": "7.36",
+          "time24": "07:36"
+        },
+        {
+          "seq": 6,
+          "stopName": "Musheerabad",
+          "landmark": "Signal",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 7,
+          "stopName": "Golconda x road",
+          "landmark": "Care hospital",
+          "timeLabel": "7.48",
+          "time24": "07:48"
+        },
+        {
+          "seq": 8,
+          "stopName": "Lepakshi",
+          "landmark": "Opp Police station near",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 9,
+          "stopName": "RTC x Road",
+          "landmark": "Hanuman Temple",
+          "timeLabel": "7.56",
+          "time24": "07:56"
+        },
+        {
+          "seq": 10,
+          "stopName": "Ashok Nagar",
+          "landmark": "Before Signals at ATM",
+          "timeLabel": "7.58",
+          "time24": "07:58"
+        },
+        {
+          "seq": 11,
+          "stopName": "Indira Park",
+          "landmark": "Before signal",
+          "timeLabel": "8.02",
+          "time24": "08:02"
+        },
+        {
+          "seq": 12,
+          "stopName": "Lakdi-ka-pool",
+          "landmark": "Dwaraka Hotel",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 13,
+          "stopName": "Mehidipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.18",
+          "time24": "08:18"
+        },
+        {
+          "seq": 14,
+          "stopName": "Langar House",
+          "landmark": "At Pochamma temple",
+          "timeLabel": "8.25",
+          "time24": "08:25"
+        },
+        {
+          "seq": 15,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R18",
+      "routeNumber": "18",
+      "area": "ECIL",
+      "rawTitle": "Route – 18 (ECIL)",
+      "routeName": "Route 18 - ECIL",
+      "note": "",
+      "timetablePage": 8,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "ECIL x roads",
+          "landmark": "Municipal office",
+          "timeLabel": "7.15 AM",
+          "time24": "07:15"
+        },
+        {
+          "seq": 2,
+          "stopName": "H B Colony",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.20",
+          "time24": "07:20"
+        },
+        {
+          "seq": 3,
+          "stopName": "Lalapet",
+          "landmark": "Ram Theatre",
+          "timeLabel": "7.25",
+          "time24": "07:25"
+        },
+        {
+          "seq": 4,
+          "stopName": "ST Anns School",
+          "landmark": "Andhra Bank ATM",
+          "timeLabel": "7.28",
+          "time24": "07:28"
+        },
+        {
+          "seq": 5,
+          "stopName": "Tarnaka",
+          "landmark": "Indian oil petrol bunk",
+          "timeLabel": "7.32",
+          "time24": "07:32"
+        },
+        {
+          "seq": 6,
+          "stopName": "Mettuguda",
+          "landmark": "Before church, RTC Bus Stop",
+          "timeLabel": "7.37",
+          "time24": "07:37"
+        },
+        {
+          "seq": 7,
+          "stopName": "Chilakalaguda",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.42",
+          "time24": "07:42"
+        },
+        {
+          "seq": 8,
+          "stopName": "Padmarao Nagar",
+          "landmark": "Park",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 9,
+          "stopName": "Musheerabad",
+          "landmark": "Hi-line gate",
+          "timeLabel": "7.47",
+          "time24": "07:47"
+        },
+        {
+          "seq": 10,
+          "stopName": "Kavadiguda",
+          "landmark": "Kalpana Bus stop",
+          "timeLabel": "7.52",
+          "time24": "07:52"
+        },
+        {
+          "seq": 11,
+          "stopName": "Gosala",
+          "landmark": "Gosala",
+          "timeLabel": "7.57",
+          "time24": "07:57"
+        },
+        {
+          "seq": 12,
+          "stopName": "Mehidipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 13,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R20",
+      "routeNumber": "20",
+      "area": "AS Rao Nagar",
+      "rawTitle": "Route – 20 (AS Rao Nagar )",
+      "routeName": "Route 20 - AS Rao Nagar",
+      "note": "",
+      "timetablePage": 9,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Radhika",
+          "landmark": "Radhika Theatre",
+          "timeLabel": "7.15 AM",
+          "time24": "07:15"
+        },
+        {
+          "seq": 2,
+          "stopName": "Officers colony",
+          "landmark": "Before bus stop",
+          "timeLabel": "7.17",
+          "time24": "07:17"
+        },
+        {
+          "seq": 3,
+          "stopName": "Sainikpuri x Road",
+          "landmark": "After Signals",
+          "timeLabel": "7.20",
+          "time24": "07:20"
+        },
+        {
+          "seq": 4,
+          "stopName": "Neredmet x Road",
+          "landmark": "After turning",
+          "timeLabel": "7.24",
+          "time24": "07:24"
+        },
+        {
+          "seq": 5,
+          "stopName": "Vinayak Nagar",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.26",
+          "time24": "07:26"
+        },
+        {
+          "seq": 6,
+          "stopName": "Krupa Complex",
+          "landmark": "Mini bus stop",
+          "timeLabel": "7.28",
+          "time24": "07:28"
+        },
+        {
+          "seq": 7,
+          "stopName": "Safilguda x roads",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.30",
+          "time24": "07:30"
+        },
+        {
+          "seq": 8,
+          "stopName": "Anandbagh",
+          "landmark": "After signals",
+          "timeLabel": "7.34",
+          "time24": "07:34"
+        },
+        {
+          "seq": 9,
+          "stopName": "Anutex -Malkajgiri",
+          "landmark": "Opp. Anutex",
+          "timeLabel": "7.38",
+          "time24": "07:38"
+        },
+        {
+          "seq": 10,
+          "stopName": "Sai Ram Theatre",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 11,
+          "stopName": "Mettuguda",
+          "landmark": "Before the signal",
+          "timeLabel": "7.43",
+          "time24": "07:43"
+        },
+        {
+          "seq": 12,
+          "stopName": "Chilakalaguda",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.48",
+          "time24": "07:48"
+        },
+        {
+          "seq": 13,
+          "stopName": "Musheerabad",
+          "landmark": "Hi-line gate",
+          "timeLabel": "7.51",
+          "time24": "07:51"
+        },
+        {
+          "seq": 14,
+          "stopName": "Kavadiguda",
+          "landmark": "Kalpana Bus stop",
+          "timeLabel": "7.53",
+          "time24": "07:53"
+        },
+        {
+          "seq": 15,
+          "stopName": "Mehidipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 16,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R22",
+      "routeNumber": "22",
+      "area": "AS Rao Nagar- RADHIKA",
+      "rawTitle": "Route – 22 (AS Rao Nagar- RADHIKA)",
+      "routeName": "Route 22 - AS Rao Nagar- RADHIKA",
+      "note": "",
+      "timetablePage": 9,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Radhika (ECIL)",
+          "landmark": "Radhika Theatre",
+          "timeLabel": "7.15 AM",
+          "time24": "07:15"
+        },
+        {
+          "seq": 2,
+          "stopName": "Officers colony",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.17",
+          "time24": "07:17"
+        },
+        {
+          "seq": 3,
+          "stopName": "Sainikpuri x road",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.20",
+          "time24": "07:20"
+        },
+        {
+          "seq": 4,
+          "stopName": "Neredmet x road",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.24",
+          "time24": "07:24"
+        },
+        {
+          "seq": 5,
+          "stopName": "Maredpally",
+          "landmark": "Before RTC bus stop",
+          "timeLabel": "7.34",
+          "time24": "07:34"
+        },
+        {
+          "seq": 6,
+          "stopName": "Maredpally",
+          "landmark": "SBH",
+          "timeLabel": "7.37",
+          "time24": "07:37"
+        },
+        {
+          "seq": 7,
+          "stopName": "Sangeeth",
+          "landmark": "Florist, Near ISKCON",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 8,
+          "stopName": "Patny",
+          "landmark": "Police station",
+          "timeLabel": "7.43",
+          "time24": "07:43"
+        },
+        {
+          "seq": 9,
+          "stopName": "Pizza Hut",
+          "landmark": "Pizza hut",
+          "timeLabel": "7.47",
+          "time24": "07:47"
+        },
+        {
+          "seq": 10,
+          "stopName": "HPS",
+          "landmark": "Near Pantaloons",
+          "timeLabel": "7.52",
+          "time24": "07:52"
+        },
+        {
+          "seq": 11,
+          "stopName": "Life Style",
+          "landmark": "Before signals",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 12,
+          "stopName": "Care hospital",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 13,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 14,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R24",
+      "routeNumber": "24",
+      "area": "ALWAL",
+      "rawTitle": "Route – 24 (ALWAL)",
+      "routeName": "Route 24 - ALWAL",
+      "note": "",
+      "timetablePage": 10,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Alwal",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.15 AM",
+          "time24": "07:15"
+        },
+        {
+          "seq": 2,
+          "stopName": "Lothukunta",
+          "landmark": "Vijay cycle store",
+          "timeLabel": "7.20",
+          "time24": "07:20"
+        },
+        {
+          "seq": 3,
+          "stopName": "Lalbazar",
+          "landmark": "Opp. Mahankali temple",
+          "timeLabel": "7.25",
+          "time24": "07:25"
+        },
+        {
+          "seq": 4,
+          "stopName": "Thirumalgherry",
+          "landmark": "Near the signal",
+          "timeLabel": "7.30",
+          "time24": "07:30"
+        },
+        {
+          "seq": 5,
+          "stopName": "Kharkhana",
+          "landmark": "China bazar",
+          "timeLabel": "7.35",
+          "time24": "07:35"
+        },
+        {
+          "seq": 6,
+          "stopName": "Vikrampuri",
+          "landmark": "Opp. Oxygen hospital",
+          "timeLabel": "7.38",
+          "time24": "07:38"
+        },
+        {
+          "seq": 7,
+          "stopName": "JBS",
+          "landmark": "Near the bus stop",
+          "timeLabel": "7.41",
+          "time24": "07:41"
+        },
+        {
+          "seq": 8,
+          "stopName": "Patny",
+          "landmark": "Police station",
+          "timeLabel": "7.44",
+          "time24": "07:44"
+        },
+        {
+          "seq": 9,
+          "stopName": "Pizza hut",
+          "landmark": "pizza hut",
+          "timeLabel": "7.47",
+          "time24": "07:47"
+        },
+        {
+          "seq": 10,
+          "stopName": "Airport",
+          "landmark": "Andhra Bank",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 11,
+          "stopName": "HPS",
+          "landmark": "Pantaloons",
+          "timeLabel": "7.52",
+          "time24": "07:52"
+        },
+        {
+          "seq": 12,
+          "stopName": "Life style",
+          "landmark": "Mebas",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 13,
+          "stopName": "JVR park",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.57",
+          "time24": "07:57"
+        },
+        {
+          "seq": 14,
+          "stopName": "Care hospital",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 15,
+          "stopName": "Pension Office",
+          "landmark": "Opp. Pension Office",
+          "timeLabel": "8.08",
+          "time24": "08:08"
+        },
+        {
+          "seq": 16,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 17,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R25",
+      "routeNumber": "25",
+      "area": "J B S",
+      "rawTitle": "Route – 25 (J B S)",
+      "routeName": "Route 25 - J B S",
+      "note": "",
+      "timetablePage": 10,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "JBS",
+          "landmark": "Near the bus stop",
+          "timeLabel": "7.40 AM",
+          "time24": "07:40"
+        },
+        {
+          "seq": 2,
+          "stopName": "Patny",
+          "landmark": "Police station",
+          "timeLabel": "7.43",
+          "time24": "07:43"
+        },
+        {
+          "seq": 3,
+          "stopName": "Paradise",
+          "landmark": "Fire Station",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 4,
+          "stopName": "Pizza hut",
+          "landmark": "pizza hut",
+          "timeLabel": "7.47",
+          "time24": "07:47"
+        },
+        {
+          "seq": 5,
+          "stopName": "Airport",
+          "landmark": "Andhra Bank",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 6,
+          "stopName": "HPS",
+          "landmark": "Pantaloons",
+          "timeLabel": "7.52",
+          "time24": "07:52"
+        },
+        {
+          "seq": 7,
+          "stopName": "Life style",
+          "landmark": "Mebas",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 8,
+          "stopName": "JVR park",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.57",
+          "time24": "07:57"
+        },
+        {
+          "seq": 9,
+          "stopName": "Care hospital",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 10,
+          "stopName": "Pension Office",
+          "landmark": "Opp. Pension Office",
+          "timeLabel": "8.08",
+          "time24": "08:08"
+        },
+        {
+          "seq": 11,
+          "stopName": "Nmdc",
+          "landmark": "M, Sweet House",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 12,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 13,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R26",
+      "routeNumber": "26",
+      "area": "SUCHITRA",
+      "rawTitle": "Route – 26 (SUCHITRA)",
+      "routeName": "Route 26 - SUCHITRA",
+      "note": "",
+      "timetablePage": 11,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Jeedimetla village",
+          "landmark": "Opp. HDFC",
+          "timeLabel": "7.15 AM",
+          "time24": "07:15"
+        },
+        {
+          "seq": 2,
+          "stopName": "Suchitra",
+          "landmark": "Signal",
+          "timeLabel": "7.18",
+          "time24": "07:18"
+        },
+        {
+          "seq": 3,
+          "stopName": "Suchitra Jn.",
+          "landmark": "Bus stop",
+          "timeLabel": "7.20",
+          "time24": "07:20"
+        },
+        {
+          "seq": 4,
+          "stopName": "Bowenpally",
+          "landmark": "MMR garden",
+          "timeLabel": "7.28",
+          "time24": "07:28"
+        },
+        {
+          "seq": 5,
+          "stopName": "Sowjanya colony",
+          "landmark": "HP petrol pump",
+          "timeLabel": "7.30",
+          "time24": "07:30"
+        },
+        {
+          "seq": 6,
+          "stopName": "Ashok gardens",
+          "landmark": "HDFC Bank",
+          "timeLabel": "7.33",
+          "time24": "07:33"
+        },
+        {
+          "seq": 7,
+          "stopName": "Manovikas Nagar",
+          "landmark": "NIMH",
+          "timeLabel": "7.37",
+          "time24": "07:37"
+        },
+        {
+          "seq": 8,
+          "stopName": "Sikh Village",
+          "landmark": "Bus stop",
+          "timeLabel": "7.41",
+          "time24": "07:41"
+        },
+        {
+          "seq": 9,
+          "stopName": "Paradise",
+          "landmark": "Fire Station",
+          "timeLabel": "7.46",
+          "time24": "07:46"
+        },
+        {
+          "seq": 10,
+          "stopName": "Airport",
+          "landmark": "Andhra Bank",
+          "timeLabel": "7.52",
+          "time24": "07:52"
+        },
+        {
+          "seq": 11,
+          "stopName": "HPS",
+          "landmark": "Pantaloons",
+          "timeLabel": "7.54",
+          "time24": "07:54"
+        },
+        {
+          "seq": 12,
+          "stopName": "Life style",
+          "landmark": "Mebas",
+          "timeLabel": "7.56",
+          "time24": "07:56"
+        },
+        {
+          "seq": 13,
+          "stopName": "JVR park",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.58",
+          "time24": "07:58"
+        },
+        {
+          "seq": 14,
+          "stopName": "Care hospital",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.06",
+          "time24": "08:06"
+        },
+        {
+          "seq": 15,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 16,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R30",
+      "routeNumber": "30",
+      "area": "NAGOLE",
+      "rawTitle": "Route – 30 (NAGOLE)",
+      "routeName": "Route 30 - NAGOLE",
+      "note": "",
+      "timetablePage": 12,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Nagole x roads",
+          "landmark": "After signals",
+          "timeLabel": "7.25 AM",
+          "time24": "07:25"
+        },
+        {
+          "seq": 2,
+          "stopName": "Mohan Nagar",
+          "landmark": "Before junction",
+          "timeLabel": "7.28",
+          "time24": "07:28"
+        },
+        {
+          "seq": 3,
+          "stopName": "Kothapet fruit market",
+          "landmark": "Andhra Bank",
+          "timeLabel": "7.33",
+          "time24": "07:33"
+        },
+        {
+          "seq": 4,
+          "stopName": "Chaitanyapuri",
+          "landmark": "Puspha gardens",
+          "timeLabel": "7.38",
+          "time24": "07:38"
+        },
+        {
+          "seq": 5,
+          "stopName": "Dilsukh Nagar",
+          "landmark": "KMs Brand Street",
+          "timeLabel": "7.42",
+          "time24": "07:42"
+        },
+        {
+          "seq": 6,
+          "stopName": "Moosarambagh",
+          "landmark": "After Signals",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 7,
+          "stopName": "Malakpet",
+          "landmark": "Before Super Bazar bus stop",
+          "timeLabel": "7.48",
+          "time24": "07:48"
+        },
+        {
+          "seq": 8,
+          "stopName": "Nalgonda x roads",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 9,
+          "stopName": "Chaderghat",
+          "landmark": "Near bus stop",
+          "timeLabel": "7.53",
+          "time24": "07:53"
+        },
+        {
+          "seq": 10,
+          "stopName": "Afzal gunj",
+          "landmark": "Before Osmania Hospital",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 11,
+          "stopName": "Abids",
+          "landmark": "Opp. Chermas",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 12,
+          "stopName": "Lakdi – ka – pool",
+          "landmark": "Saifabad Police Station",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 13,
+          "stopName": "NMDC",
+          "landmark": "After Madhur Sweets",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 14,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 15,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R32",
+      "routeNumber": "32",
+      "area": "KOTHAPET",
+      "rawTitle": "Route – 32 (KOTHAPET)",
+      "routeName": "Route 32 - KOTHAPET",
+      "note": "",
+      "timetablePage": 12,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Kothapet fruit market",
+          "landmark": "Andhra Bank",
+          "timeLabel": "7.33",
+          "time24": "07:33"
+        },
+        {
+          "seq": 2,
+          "stopName": "Chaitanyapuri",
+          "landmark": "Puspha gardens",
+          "timeLabel": "7.38",
+          "time24": "07:38"
+        },
+        {
+          "seq": 3,
+          "stopName": "Dilsukh nagar",
+          "landmark": "KMs Brand Street",
+          "timeLabel": "7.42",
+          "time24": "07:42"
+        },
+        {
+          "seq": 4,
+          "stopName": "Malakpet",
+          "landmark": "Before Super Bazar bus stop",
+          "timeLabel": "7.48",
+          "time24": "07:48"
+        },
+        {
+          "seq": 5,
+          "stopName": "Nalgonda x roads",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 6,
+          "stopName": "Chaderghat",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "7.53",
+          "time24": "07:53"
+        },
+        {
+          "seq": 7,
+          "stopName": "Nimboli adda",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.56",
+          "time24": "07:56"
+        },
+        {
+          "seq": 8,
+          "stopName": "Kachiguda",
+          "landmark": "Vysya hostel before signal",
+          "timeLabel": "8.04",
+          "time24": "08:04"
+        },
+        {
+          "seq": 9,
+          "stopName": "Narayanguda",
+          "landmark": "Opp. Shanthi theatre",
+          "timeLabel": "8.06",
+          "time24": "08:06"
+        },
+        {
+          "seq": 10,
+          "stopName": "MLA Quarters",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.08",
+          "time24": "08:08"
+        },
+        {
+          "seq": 11,
+          "stopName": "Lakdi – ka – pool",
+          "landmark": "Saifabad Police Station",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 12,
+          "stopName": "NMDC",
+          "landmark": "After Madhur sweets",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 13,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 14,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R34",
+      "routeNumber": "34",
+      "area": "L.B. NAGAR",
+      "rawTitle": "Route – 34 (L.B. NAGAR)",
+      "routeName": "Route 34 - L.B. NAGAR",
+      "note": "",
+      "timetablePage": 13,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "L.B. Nagar",
+          "landmark": "Govt. High School",
+          "timeLabel": "7.25 AM",
+          "time24": "07:25"
+        },
+        {
+          "seq": 2,
+          "stopName": "Astalaxmi Temple",
+          "landmark": "Opp: More/Metro Rly Stn.",
+          "timeLabel": "7.29",
+          "time24": "07:29"
+        },
+        {
+          "seq": 3,
+          "stopName": "Kothapet fruit market",
+          "landmark": "Andhra Bank",
+          "timeLabel": "7.33",
+          "time24": "07:33"
+        },
+        {
+          "seq": 4,
+          "stopName": "Chaitanyapuri",
+          "landmark": "Puspha gardens",
+          "timeLabel": "7.37",
+          "time24": "07:37"
+        },
+        {
+          "seq": 5,
+          "stopName": "Dilsukh Nagar",
+          "landmark": "KMs Brand Street",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 6,
+          "stopName": "Moosarambagh",
+          "landmark": "After Signals",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 7,
+          "stopName": "Malakpet",
+          "landmark": "Before Super Bazar bus stop",
+          "timeLabel": "7.48",
+          "time24": "07:48"
+        },
+        {
+          "seq": 8,
+          "stopName": "Nalgonda x roads",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 9,
+          "stopName": "Chaderghat",
+          "landmark": "Near bus stop",
+          "timeLabel": "7.53",
+          "time24": "07:53"
+        },
+        {
+          "seq": 10,
+          "stopName": "Koti",
+          "landmark": "Sri Laxmi Narasimha swamy mandir",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 11,
+          "stopName": "Abids",
+          "landmark": "Opp. Chermas",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 12,
+          "stopName": "Lakdi – ka – pool",
+          "landmark": "Saifabad Police Station",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 13,
+          "stopName": "NMDC",
+          "landmark": "After Madhur Sweets",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 14,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 15,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R36",
+      "routeNumber": "36",
+      "area": "DILSUKHNAGAR",
+      "rawTitle": "Route – 36 (DILSUKHNAGAR)",
+      "routeName": "Route 36 - DILSUKHNAGAR",
+      "note": "",
+      "timetablePage": 13,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Dilsukh Nagar",
+          "landmark": "KMs Brand Street",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 2,
+          "stopName": "Moosarambagh",
+          "landmark": "After Signals",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 3,
+          "stopName": "Malakpet",
+          "landmark": "Before Super Bazar bus stop",
+          "timeLabel": "7.48",
+          "time24": "07:48"
+        },
+        {
+          "seq": 4,
+          "stopName": "Nalgonda x roads",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 5,
+          "stopName": "Chaderghat",
+          "landmark": "Near bus stop",
+          "timeLabel": "7.53",
+          "time24": "07:53"
+        },
+        {
+          "seq": 6,
+          "stopName": "Koti",
+          "landmark": "Sri Laxmi Narasimha swamy mandir",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 7,
+          "stopName": "Abids",
+          "landmark": "Opp. Chermas",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 8,
+          "stopName": "Lakdi – ka – pool",
+          "landmark": "Saifabad Police Station",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 9,
+          "stopName": "NMDC",
+          "landmark": "After Madhur Sweets",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 10,
+          "stopName": "Mehdipatnam",
+          "landmark": "Pillar No.21 & 22",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 11,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R44",
+      "routeNumber": "44",
+      "area": "ALAKAPURI",
+      "rawTitle": "Route – 44 (ALAKAPURI)",
+      "routeName": "Route 44 - ALAKAPURI",
+      "note": "",
+      "timetablePage": 14,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Alakapuri",
+          "landmark": "After Signals",
+          "timeLabel": "7.40 AM",
+          "time24": "07:40"
+        },
+        {
+          "seq": 2,
+          "stopName": "Big Bazar",
+          "landmark": "Ratnadeep",
+          "timeLabel": "7.48",
+          "time24": "07:48"
+        },
+        {
+          "seq": 3,
+          "stopName": "L.B. Nagar",
+          "landmark": "After Bus stop",
+          "timeLabel": "7.53",
+          "time24": "07:53"
+        },
+        {
+          "seq": 4,
+          "stopName": "Sagar Ring Road",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.57",
+          "time24": "07:57"
+        },
+        {
+          "seq": 5,
+          "stopName": "Gayathri Nagar",
+          "landmark": "Petrol Pump",
+          "timeLabel": "8.02",
+          "time24": "08:02"
+        },
+        {
+          "seq": 6,
+          "stopName": "Manda mallamma fn hall",
+          "landmark": "After RTC Bus Stop",
+          "timeLabel": "8.07",
+          "time24": "08:07"
+        },
+        {
+          "seq": 7,
+          "stopName": "Owaisi Hospital",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 8,
+          "stopName": "DRDL",
+          "landmark": "SBH ATM",
+          "timeLabel": "8.14",
+          "time24": "08:14"
+        },
+        {
+          "seq": 9,
+          "stopName": "Chandrayangutta",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 10,
+          "stopName": "Aramghar ring road",
+          "landmark": "Underground last ending",
+          "timeLabel": "8.25",
+          "time24": "08:25"
+        },
+        {
+          "seq": 11,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R45",
+      "routeNumber": "45",
+      "area": "SAGAR RING ROAD",
+      "rawTitle": "Route – 45 (SAGAR RING ROAD)",
+      "routeName": "Route 45 - SAGAR RING ROAD",
+      "note": "",
+      "timetablePage": 14,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Sagar X Roads",
+          "landmark": "After Signals",
+          "timeLabel": "7.40 AM",
+          "time24": "07:40"
+        },
+        {
+          "seq": 2,
+          "stopName": "Kharmanghat",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 3,
+          "stopName": "Champapet",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.58",
+          "time24": "07:58"
+        },
+        {
+          "seq": 4,
+          "stopName": "Santhosh Nagar",
+          "landmark": "Yadagiri Theatre",
+          "timeLabel": "8.02",
+          "time24": "08:02"
+        },
+        {
+          "seq": 5,
+          "stopName": "DRDL",
+          "landmark": "SBH ATM",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 6,
+          "stopName": "Chandrayangutta",
+          "landmark": "Near Bus stop",
+          "timeLabel": "8.07",
+          "time24": "08:07"
+        },
+        {
+          "seq": 7,
+          "stopName": "Aramghar ring road",
+          "landmark": "Underground last ending",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 8,
+          "stopName": "Attapur",
+          "landmark": "Near RTC Bus stop",
+          "timeLabel": "8.26",
+          "time24": "08:26"
+        },
+        {
+          "seq": 9,
+          "stopName": "Hyderguda",
+          "landmark": "Near Jana Priya",
+          "timeLabel": "8.30",
+          "time24": "08:30"
+        },
+        {
+          "seq": 10,
+          "stopName": "Langarhouse",
+          "landmark": "After Bridge",
+          "timeLabel": "8.32",
+          "time24": "08:32"
+        },
+        {
+          "seq": 11,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R46",
+      "routeNumber": "46",
+      "area": "VANASTHALIPURAM",
+      "rawTitle": "Route – 46 (VANASTHALIPURAM)",
+      "routeName": "Route 46 - VANASTHALIPURAM",
+      "note": "",
+      "timetablePage": 15,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Panama",
+          "landmark": "Near Panama Bus stop",
+          "timeLabel": "7.45 AM",
+          "time24": "07:45"
+        },
+        {
+          "seq": 2,
+          "stopName": "Chinthalkunta",
+          "landmark": "Indian Oil petrol pump",
+          "timeLabel": "7.48",
+          "time24": "07:48"
+        },
+        {
+          "seq": 3,
+          "stopName": "L.B. Nagar",
+          "landmark": "After bus stop",
+          "timeLabel": "7.51",
+          "time24": "07:51"
+        },
+        {
+          "seq": 4,
+          "stopName": "Sagar Ring Road",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.53",
+          "time24": "07:53"
+        },
+        {
+          "seq": 5,
+          "stopName": "Champapet",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.58",
+          "time24": "07:58"
+        },
+        {
+          "seq": 6,
+          "stopName": "Owaisi Hospital",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 7,
+          "stopName": "DRDL",
+          "landmark": "SBH ATM",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 8,
+          "stopName": "Chandrayangutta",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 9,
+          "stopName": "Aramghar ring road",
+          "landmark": "Underground last ending",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 10,
+          "stopName": "Rajendra Nagar",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.25",
+          "time24": "08:25"
+        },
+        {
+          "seq": 11,
+          "stopName": "Appa Junction",
+          "landmark": "Circle towards Narsingi",
+          "timeLabel": "8.30",
+          "time24": "08:30"
+        },
+        {
+          "seq": 12,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R48",
+      "routeNumber": "48",
+      "area": "NGO’s COLONY",
+      "rawTitle": "Route – 48 (NGO’s COLONY)",
+      "routeName": "Route 48 - NGO’s COLONY",
+      "note": "",
+      "timetablePage": 15,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "NGOs Colony",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.25 AM",
+          "time24": "07:25"
+        },
+        {
+          "seq": 2,
+          "stopName": "BN Reddy Nagar",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.30",
+          "time24": "07:30"
+        },
+        {
+          "seq": 3,
+          "stopName": "Hasmathpet",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.35",
+          "time24": "07:35"
+        },
+        {
+          "seq": 4,
+          "stopName": "Sagar Ring Road",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 5,
+          "stopName": "Biramalguda",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 6,
+          "stopName": "Kharmanghat",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 7,
+          "stopName": "IS Sadan",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 8,
+          "stopName": "Santhosh Nagar",
+          "landmark": "Yadagiri Theatre",
+          "timeLabel": "8.02",
+          "time24": "08:02"
+        },
+        {
+          "seq": 9,
+          "stopName": "DRDL",
+          "landmark": "SBH ATM",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 10,
+          "stopName": "Chandrayangutta",
+          "landmark": "Near Bus stop",
+          "timeLabel": "8.07",
+          "time24": "08:07"
+        },
+        {
+          "seq": 11,
+          "stopName": "Aramghar ring road",
+          "landmark": "Underground last ending",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 12,
+          "stopName": "Attapur",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "8.26",
+          "time24": "08:26"
+        },
+        {
+          "seq": 13,
+          "stopName": "Hyderguda",
+          "landmark": "Near Jana Priya",
+          "timeLabel": "8.30",
+          "time24": "08:30"
+        },
+        {
+          "seq": 14,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R50",
+      "routeNumber": "50",
+      "area": "SR NAGAR",
+      "rawTitle": "Route – 50 (SR NAGAR)",
+      "routeName": "Route 50 - SR NAGAR",
+      "note": "",
+      "timetablePage": 16,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Gokul Theatre",
+          "landmark": "Opp. Gokul Theatre",
+          "timeLabel": "7.40 AM",
+          "time24": "07:40"
+        },
+        {
+          "seq": 2,
+          "stopName": "ESI",
+          "landmark": "Opp ESI bus stop",
+          "timeLabel": "7.42",
+          "time24": "07:42"
+        },
+        {
+          "seq": 3,
+          "stopName": "S R Nagar",
+          "landmark": "After signal",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 4,
+          "stopName": "HUDA Maitrivanam",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.47",
+          "time24": "07:47"
+        },
+        {
+          "seq": 5,
+          "stopName": "Ameerpet",
+          "landmark": "Opp chandana brothers, after bus stop",
+          "timeLabel": "7.52",
+          "time24": "07:52"
+        },
+        {
+          "seq": 6,
+          "stopName": "Punjagutta central",
+          "landmark": "After signal",
+          "timeLabel": "7.57",
+          "time24": "07:57"
+        },
+        {
+          "seq": 7,
+          "stopName": "Taj Krishna",
+          "landmark": "Near Taj Krishna",
+          "timeLabel": "8.02",
+          "time24": "08:02"
+        },
+        {
+          "seq": 8,
+          "stopName": "Care hospital",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.04",
+          "time24": "08:04"
+        },
+        {
+          "seq": 9,
+          "stopName": "Pension office",
+          "landmark": "After signal",
+          "timeLabel": "8.06",
+          "time24": "08:06"
+        },
+        {
+          "seq": 10,
+          "stopName": "Masab tank",
+          "landmark": "After signal",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 11,
+          "stopName": "Mehidipatnam",
+          "landmark": "Piller No.21 & 22",
+          "timeLabel": "8.14",
+          "time24": "08:14"
+        },
+        {
+          "seq": 12,
+          "stopName": "Nanal nagar",
+          "landmark": "RTA Office",
+          "timeLabel": "8.16",
+          "time24": "08:16"
+        },
+        {
+          "seq": 13,
+          "stopName": "Tolichowki",
+          "landmark": "After signal, RTC bus stop",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 14,
+          "stopName": "Reliance super market",
+          "landmark": "Opp Super market",
+          "timeLabel": "8.22",
+          "time24": "08:22"
+        },
+        {
+          "seq": 15,
+          "stopName": "Narayanamma college",
+          "landmark": "Kaman",
+          "timeLabel": "8.25",
+          "time24": "08:25"
+        },
+        {
+          "seq": 16,
+          "stopName": "Dargah",
+          "landmark": "After signal",
+          "timeLabel": "8.28",
+          "time24": "08:28"
+        },
+        {
+          "seq": 17,
+          "stopName": "Delhi Public School",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.33",
+          "time24": "08:33"
+        },
+        {
+          "seq": 18,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R52",
+      "routeNumber": "52",
+      "area": "SRINAGAR COLONY",
+      "rawTitle": "Route – 52 (SRINAGAR COLONY)",
+      "routeName": "Route 52 - SRINAGAR COLONY",
+      "note": "",
+      "timetablePage": 18,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Gokul Theatre",
+          "landmark": "Opp. Gokul Theatre",
+          "timeLabel": "7.40 AM",
+          "time24": "07:40"
+        },
+        {
+          "seq": 2,
+          "stopName": "ESI",
+          "landmark": "Opp ESI bus stop",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 3,
+          "stopName": "Maitrivanam",
+          "landmark": "Near Saradhi studio",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 4,
+          "stopName": "Yousufguda",
+          "landmark": "After turning",
+          "timeLabel": "7.58",
+          "time24": "07:58"
+        },
+        {
+          "seq": 5,
+          "stopName": "Yousufguda Basti",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 6,
+          "stopName": "Ratnadeep",
+          "landmark": "Park",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 7,
+          "stopName": "TV9",
+          "landmark": "Before signal",
+          "timeLabel": "8.08",
+          "time24": "08:08"
+        },
+        {
+          "seq": 8,
+          "stopName": "Annapoorna studio",
+          "landmark": "After signal",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 9,
+          "stopName": "LVP Eye Hospital",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.13",
+          "time24": "08:13"
+        },
+        {
+          "seq": 10,
+          "stopName": "BVBPS cancer hospital",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.18",
+          "time24": "08:18"
+        },
+        {
+          "seq": 11,
+          "stopName": "Film Nagar",
+          "landmark": "Opp. RTC bus stop",
+          "timeLabel": "8.22",
+          "time24": "08:22"
+        },
+        {
+          "seq": 12,
+          "stopName": "Dargah",
+          "landmark": "After signal",
+          "timeLabel": "8.32",
+          "time24": "08:32"
+        },
+        {
+          "seq": 13,
+          "stopName": "Khajaguda",
+          "landmark": "DPS",
+          "timeLabel": "8.38",
+          "time24": "08:38"
+        },
+        {
+          "seq": 14,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R54",
+      "routeNumber": "54",
+      "area": "PR NAGAR",
+      "rawTitle": "Route – 54 (PR NAGAR)",
+      "routeName": "Route 54 - PR NAGAR",
+      "note": "",
+      "timetablePage": 18,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "P R Nagar",
+          "landmark": "Near bus stop",
+          "timeLabel": "7.35 AM",
+          "time24": "07:35"
+        },
+        {
+          "seq": 2,
+          "stopName": "Moti nagar",
+          "landmark": "Near bus stop",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 3,
+          "stopName": "Yousufguda",
+          "landmark": "Near check post",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 4,
+          "stopName": "Jubilee check post",
+          "landmark": "After the signal",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 5,
+          "stopName": "Peddamma temple",
+          "landmark": "Near peddamma temple",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 6,
+          "stopName": "Madhapur",
+          "landmark": "Near police station",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 7,
+          "stopName": "Hi-tech city",
+          "landmark": "After shilparamam bus stop",
+          "timeLabel": "8.18",
+          "time24": "08:18"
+        },
+        {
+          "seq": 8,
+          "stopName": "Kothaguda x roads",
+          "landmark": "After the signal",
+          "timeLabel": "8.28",
+          "time24": "08:28"
+        },
+        {
+          "seq": 9,
+          "stopName": "Gachibowli",
+          "landmark": "ORR entrance",
+          "timeLabel": "8.34",
+          "time24": "08:34"
+        },
+        {
+          "seq": 10,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R60",
+      "routeNumber": "60",
+      "area": "B H E L",
+      "rawTitle": "Route – 60 (B H E L)",
+      "routeName": "Route 60 - B H E L",
+      "note": "",
+      "timetablePage": 19,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "ICRISAT",
+          "landmark": "RTC Bus stop",
+          "timeLabel": "7.50 AM",
+          "time24": "07:50"
+        },
+        {
+          "seq": 2,
+          "stopName": "Beeramguda",
+          "landmark": "Kaman",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 3,
+          "stopName": "Lingampally",
+          "landmark": "Near Police Station",
+          "timeLabel": "8.17",
+          "time24": "08:17"
+        },
+        {
+          "seq": 4,
+          "stopName": "Railway Gate",
+          "landmark": "Gate",
+          "timeLabel": "8.22",
+          "time24": "08:22"
+        },
+        {
+          "seq": 5,
+          "stopName": "Gulmohar Park",
+          "landmark": "Opp. Gate",
+          "timeLabel": "8.25",
+          "time24": "08:25"
+        },
+        {
+          "seq": 6,
+          "stopName": "HCU",
+          "landmark": "Opp. HCU gate",
+          "timeLabel": "8.28",
+          "time24": "08:28"
+        },
+        {
+          "seq": 7,
+          "stopName": "Gachibowli stadium",
+          "landmark": "",
+          "timeLabel": "8.33",
+          "time24": "08:33"
+        },
+        {
+          "seq": 8,
+          "stopName": "Indira Nagar",
+          "landmark": "BPCL Petrol pump",
+          "timeLabel": "8.35",
+          "time24": "08:35"
+        },
+        {
+          "seq": 9,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R62",
+      "routeNumber": "62",
+      "area": "KP-JNTU",
+      "rawTitle": "Route – 62 (KP-JNTU)",
+      "routeName": "Route 62 - KP-JNTU",
+      "note": "",
+      "timetablePage": 19,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "JNTU",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.45 AM",
+          "time24": "07:45"
+        },
+        {
+          "seq": 2,
+          "stopName": "Nizampet",
+          "landmark": "BPCL petrol pump",
+          "timeLabel": "7.48",
+          "time24": "07:48"
+        },
+        {
+          "seq": 3,
+          "stopName": "Hydernagar",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "7.52",
+          "time24": "07:52"
+        },
+        {
+          "seq": 4,
+          "stopName": "Miyapur",
+          "landmark": "Opp. Talkie town",
+          "timeLabel": "7.58",
+          "time24": "07:58"
+        },
+        {
+          "seq": 5,
+          "stopName": "Huda Colony",
+          "landmark": "After the signals",
+          "timeLabel": "8.00",
+          "time24": "08:00"
+        },
+        {
+          "seq": 6,
+          "stopName": "Madina Guda",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.03",
+          "time24": "08:03"
+        },
+        {
+          "seq": 7,
+          "stopName": "Chanda Nagar",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 8,
+          "stopName": "Lingampally",
+          "landmark": "Near Police Station",
+          "timeLabel": "8.17",
+          "time24": "08:17"
+        },
+        {
+          "seq": 9,
+          "stopName": "Railway Gate",
+          "landmark": "Gate",
+          "timeLabel": "8.22",
+          "time24": "08:22"
+        },
+        {
+          "seq": 10,
+          "stopName": "Gulmohar Park",
+          "landmark": "Opp. Gate",
+          "timeLabel": "8.25",
+          "time24": "08:25"
+        },
+        {
+          "seq": 11,
+          "stopName": "HCU",
+          "landmark": "Opp. HCU gate",
+          "timeLabel": "8.30",
+          "time24": "08:30"
+        },
+        {
+          "seq": 12,
+          "stopName": "Gachibowli stadium",
+          "landmark": "",
+          "timeLabel": "8.33",
+          "time24": "08:33"
+        },
+        {
+          "seq": 13,
+          "stopName": "Indira Nagar",
+          "landmark": "BPCL Petrol pump",
+          "timeLabel": "8.35",
+          "time24": "08:35"
+        },
+        {
+          "seq": 14,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R64",
+      "routeNumber": "64",
+      "area": "PRAGATHI NAGAR",
+      "rawTitle": "Route – 64 (PRAGATHI NAGAR)",
+      "routeName": "Route 64 - PRAGATHI NAGAR",
+      "note": "",
+      "timetablePage": 20,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Pragathi Nagar",
+          "landmark": "Bus stop",
+          "timeLabel": "7.25 AM",
+          "time24": "07:25"
+        },
+        {
+          "seq": 2,
+          "stopName": "JNTU",
+          "landmark": "After the bus stop",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 3,
+          "stopName": "Nizampet",
+          "landmark": "BPCL petrol pump",
+          "timeLabel": "7.48",
+          "time24": "07:48"
+        },
+        {
+          "seq": 4,
+          "stopName": "Hydernagar",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "7.52",
+          "time24": "07:52"
+        },
+        {
+          "seq": 5,
+          "stopName": "Miyapur",
+          "landmark": "Opp. Talkie town",
+          "timeLabel": "7.58",
+          "time24": "07:58"
+        },
+        {
+          "seq": 6,
+          "stopName": "Hafeez pet",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 7,
+          "stopName": "Kondapur",
+          "landmark": "Shilpa park",
+          "timeLabel": "8.18",
+          "time24": "08:18"
+        },
+        {
+          "seq": 8,
+          "stopName": "Kondapur",
+          "landmark": "Toyota showroom",
+          "timeLabel": "8.22",
+          "time24": "08:22"
+        },
+        {
+          "seq": 9,
+          "stopName": "Kothaguda X roads",
+          "landmark": "Opp. Sujana super market",
+          "timeLabel": "8.26",
+          "time24": "08:26"
+        },
+        {
+          "seq": 10,
+          "stopName": "Gachibowli",
+          "landmark": "Starting point of ORR",
+          "timeLabel": "8.33",
+          "time24": "08:33"
+        },
+        {
+          "seq": 11,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R65",
+      "routeNumber": "65",
+      "area": "J N T U",
+      "rawTitle": "Route – 65 (J N T U)",
+      "routeName": "Route 65 - J N T U",
+      "note": "",
+      "timetablePage": 20,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "JNTU",
+          "landmark": "Opp. Anupama hospital",
+          "timeLabel": "7.45 AM",
+          "time24": "07:45"
+        },
+        {
+          "seq": 2,
+          "stopName": "Malaysian town ship",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 3,
+          "stopName": "KPHB Phase IV",
+          "landmark": "Before Bridge",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 4,
+          "stopName": "Shilparamam",
+          "landmark": "After shilparamam bus stop",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 5,
+          "stopName": "Kothaguda x road",
+          "landmark": "After Traffic Police Station",
+          "timeLabel": "8.25",
+          "time24": "08:25"
+        },
+        {
+          "seq": 6,
+          "stopName": "ORR junction",
+          "landmark": "Starting point of ORR",
+          "timeLabel": "8.33",
+          "time24": "08:33"
+        },
+        {
+          "seq": 7,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R66",
+      "routeNumber": "66",
+      "area": "JEEDIMETLA",
+      "rawTitle": "Route – 66 (JEEDIMETLA)",
+      "routeName": "Route 66 - JEEDIMETLA",
+      "note": "",
+      "timetablePage": 21,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Jeedimetla",
+          "landmark": "Shapur Nagar Police Station",
+          "timeLabel": "7.10 AM",
+          "time24": "07:10"
+        },
+        {
+          "seq": 2,
+          "stopName": "Chinthal",
+          "landmark": "Near happy children hospital",
+          "timeLabel": "7.18",
+          "time24": "07:18"
+        },
+        {
+          "seq": 3,
+          "stopName": "IDPL",
+          "landmark": "Indian Oil Petrol pump",
+          "timeLabel": "7.28",
+          "time24": "07:28"
+        },
+        {
+          "seq": 4,
+          "stopName": "KP Y Junction",
+          "landmark": "D-mart",
+          "timeLabel": "7.39",
+          "time24": "07:39"
+        },
+        {
+          "seq": 5,
+          "stopName": "KPHB",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.42",
+          "time24": "07:42"
+        },
+        {
+          "seq": 6,
+          "stopName": "JNTU",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 7,
+          "stopName": "Nizampet",
+          "landmark": "BPCL petrol pump",
+          "timeLabel": "7.50",
+          "time24": "07:50"
+        },
+        {
+          "seq": 8,
+          "stopName": "Hydernagar",
+          "landmark": "After RTC bus stop",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 9,
+          "stopName": "Hafeez pet",
+          "landmark": "RTC bus stop",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 10,
+          "stopName": "Kondapur",
+          "landmark": "Shilpa park",
+          "timeLabel": "8.14",
+          "time24": "08:14"
+        },
+        {
+          "seq": 11,
+          "stopName": "Kondapur",
+          "landmark": "Toyota showroom",
+          "timeLabel": "8.17",
+          "time24": "08:17"
+        },
+        {
+          "seq": 12,
+          "stopName": "Kothaguda X roads",
+          "landmark": "Opp. Sujana super market",
+          "timeLabel": "8.23",
+          "time24": "08:23"
+        },
+        {
+          "seq": 13,
+          "stopName": "Gachibowli",
+          "landmark": "Starting point of ORR",
+          "timeLabel": "8.32",
+          "time24": "08:32"
+        },
+        {
+          "seq": 14,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R67",
+      "routeNumber": "67",
+      "area": "KUKATPALLY",
+      "rawTitle": "Route – 67 (KUKATPALLY)",
+      "routeName": "Route 67 - KUKATPALLY",
+      "note": "",
+      "timetablePage": 21,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Kukatpally",
+          "landmark": "BJP Office",
+          "timeLabel": "7.35 AM",
+          "time24": "07:35"
+        },
+        {
+          "seq": 2,
+          "stopName": "KPHB",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 3,
+          "stopName": "JNTU",
+          "landmark": "Opp. Anupama hospital",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 4,
+          "stopName": "Malaysian town ship",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 5,
+          "stopName": "KPHB Phase IV",
+          "landmark": "Before Bridge",
+          "timeLabel": "8.05",
+          "time24": "08:05"
+        },
+        {
+          "seq": 6,
+          "stopName": "Shilparamam",
+          "landmark": "After shilparamam bus stop",
+          "timeLabel": "8.15",
+          "time24": "08:15"
+        },
+        {
+          "seq": 7,
+          "stopName": "Kothaguda x road",
+          "landmark": "After Traffic Police Station",
+          "timeLabel": "8.25",
+          "time24": "08:25"
+        },
+        {
+          "seq": 8,
+          "stopName": "ORR junction",
+          "landmark": "Starting point of ORR",
+          "timeLabel": "8.33",
+          "time24": "08:33"
+        },
+        {
+          "seq": 9,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R68",
+      "routeNumber": "68",
+      "area": "FEROZGUDA",
+      "rawTitle": "Route – 68 (FEROZGUDA)",
+      "routeName": "Route 68 - FEROZGUDA",
+      "note": "",
+      "timetablePage": 22,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Bowenpally",
+          "landmark": "Bowenpally police station",
+          "timeLabel": "7.10 AM",
+          "time24": "07:10"
+        },
+        {
+          "seq": 2,
+          "stopName": "Ferozguda",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.15",
+          "time24": "07:15"
+        },
+        {
+          "seq": 3,
+          "stopName": "Balanagar",
+          "landmark": "Opp. BBR hospital",
+          "timeLabel": "7.20",
+          "time24": "07:20"
+        },
+        {
+          "seq": 4,
+          "stopName": "Shobhana",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.25",
+          "time24": "07:25"
+        },
+        {
+          "seq": 5,
+          "stopName": "Narsapur x cross road",
+          "landmark": "CITD RTC bus stop",
+          "timeLabel": "7.28",
+          "time24": "07:28"
+        },
+        {
+          "seq": 6,
+          "stopName": "KP Y junction",
+          "landmark": "D-mart super market",
+          "timeLabel": "7.33",
+          "time24": "07:33"
+        },
+        {
+          "seq": 7,
+          "stopName": "Kukatpally",
+          "landmark": "Opp. HP petrol pump",
+          "timeLabel": "7.35",
+          "time24": "07:35"
+        },
+        {
+          "seq": 8,
+          "stopName": "Vivekandanagar",
+          "landmark": "Circle",
+          "timeLabel": "7.38",
+          "time24": "07:38"
+        },
+        {
+          "seq": 9,
+          "stopName": "KPHB",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.40",
+          "time24": "07:40"
+        },
+        {
+          "seq": 10,
+          "stopName": "JNTU",
+          "landmark": "Opp. Anupama hospital",
+          "timeLabel": "7.45",
+          "time24": "07:45"
+        },
+        {
+          "seq": 11,
+          "stopName": "Malaysian town ship",
+          "landmark": "RTC bus stop",
+          "timeLabel": "7.55",
+          "time24": "07:55"
+        },
+        {
+          "seq": 12,
+          "stopName": "Shilparamam",
+          "landmark": "After shilparamam bus stop",
+          "timeLabel": "8.10",
+          "time24": "08:10"
+        },
+        {
+          "seq": 13,
+          "stopName": "Kothaguda x road",
+          "landmark": "After Traffic Police Station",
+          "timeLabel": "8.20",
+          "time24": "08:20"
+        },
+        {
+          "seq": 14,
+          "stopName": "ORR junction",
+          "landmark": "Starting point of ORR",
+          "timeLabel": "8.30",
+          "time24": "08:30"
+        },
+        {
+          "seq": 15,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    },
+    {
+      "routeId": "R90-92",
+      "routeNumber": "90, 92",
+      "area": "MEHDIPATNAM",
+      "rawTitle": "Route – 90, 92 (MEHDIPATNAM/)",
+      "routeName": "Route 90, 92 - MEHDIPATNAM",
+      "note": "",
+      "timetablePage": 23,
+      "stops": [
+        {
+          "seq": 1,
+          "stopName": "Mehdipatnam/Jaya residency",
+          "landmark": "Pillar No.22/ Hostel",
+          "timeLabel": "8.15 AM",
+          "time24": "08:15"
+        },
+        {
+          "seq": 2,
+          "stopName": "Nanal Nagar",
+          "landmark": "Olive Hospital",
+          "timeLabel": "8.18",
+          "time24": "08:18"
+        },
+        {
+          "seq": 3,
+          "stopName": "Tolichowki",
+          "landmark": "After flyover",
+          "timeLabel": "8.22",
+          "time24": "08:22"
+        },
+        {
+          "seq": 4,
+          "stopName": "Dargah",
+          "landmark": "Bus Stop",
+          "timeLabel": "8.30",
+          "time24": "08:30"
+        },
+        {
+          "seq": 5,
+          "stopName": "DPS",
+          "landmark": "DPS School",
+          "timeLabel": "8.35",
+          "time24": "08:35"
+        },
+        {
+          "seq": 6,
+          "stopName": "CBIT",
+          "landmark": "",
+          "timeLabel": "8.50",
+          "time24": "08:50"
+        }
+      ]
+    }
+  ]
+}

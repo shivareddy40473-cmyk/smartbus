@@ -72,6 +72,22 @@ test('SmartBus API', async (t) => {
     assert.equal(missing.status, 404)
   })
 
+  await t.test('passengers can list all bus services and the student timetable', async () => {
+    const services = await request('/services')
+    assert.equal(services.status, 200)
+    assert.equal(services.data.services.length, 128)
+    const first = services.data.services.find((item) => item.serviceNo === '2085')
+    assert.ok(first)
+    assert.equal(first.destination, 'Tirupathi')
+    assert.equal(first.leavesAtLabel, '9:45 PM')
+
+    const timetable = await request('/timetable')
+    assert.equal(timetable.status, 200)
+    assert.equal(timetable.data.routes.length, 38)
+    const stops = timetable.data.routes.reduce((sum, route) => sum + route.stops.length, 0)
+    assert.equal(stops, 533)
+  })
+
   await t.test('unauthenticated, passenger, admin and unassigned callers cannot post locations', async () => {
     const payload = { latitude: 15.82, longitude: 78.04, accuracy: 10 }
     assert.equal((await request('/buses/BUS101/location', { method: 'POST', body: payload })).status, 401)
